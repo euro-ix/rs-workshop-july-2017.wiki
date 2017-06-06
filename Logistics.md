@@ -5,7 +5,7 @@ EC3R 8AJ
 
 [Map](https://www.google.co.uk/maps/place/Monument+St,+London+EC3R+8AJ/@51.5097819,-0.0881517,17z/data=!3m1!4b1!4m5!3m4!1s0x487603517d59c5bf:0x2b3e8e59b58a23eb!8m2!3d51.5098987!4d-0.0859884)
 
-The nearest station is Monument, on the Hammersmith & City and District Lines and Bank station is a 5-10 minute walk.
+The nearest station is Monument, on the Hammersmith & City and District Lines and Bank station on the Central line is a 5-10 minute walk.
 
 Some reasonably priced nearby hotels:
 
