@@ -25,7 +25,8 @@ Here are the topics we'll be working on:
 - Installing and configuring Alice-LG/Birdwatcher/BIRD
 - Looking at the API
 - What more do we need a looking glass to do?
-  - Writeable API? (Huge security risk obviously)
+  - Show specific details gotten from the bird.conf?
+  - Writable API? (Huge security risk obviously)
   - Make fancy AS path graphs?
   - Peering DB links?
 - What other BGP-Daemons should be supported besides BIRD?
