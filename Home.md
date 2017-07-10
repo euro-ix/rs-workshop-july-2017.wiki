@@ -3,7 +3,7 @@ Welcome to the Route Server July 2017 Wiki!
 Here are the topics we'll be working on:
 
 - Route validation
-- Enhance BGPerf++ to support gobgp -> Do scalability measurements bird vs. gobgp
+- Realistic benchmarks for GoBGP and BIRD
 - Additional features for LG Alice 
 
 ## Route validation
@@ -18,7 +18,12 @@ Here are the topics we'll be working on:
 - RPKI
 - IrrDB
 
-## Enhance BGPerf++ to support gobgp -> Do scalability measurements bird vs. gobgp
+## Realistic benchmarks for GoBGP and BIRD 
+
+Prepare a benchmarking setup to realistically test GoBGP and BIRD. The idea is to prepare configs with ARouteServer and carry out benchmarks with bgperf or the DE-CIX bgperf fork. The plan is to carry out scalability measurements of GoBGP. The steps we want to take are:
+* Add a config generator for GoBGP in ARouteServer.
+* Setup the benchmarking setup.
+* Carry out benchmarks.
 
 ## Additional features for LG Alice
 - Alice? who the bleep is Alice?
@@ -41,4 +46,3 @@ Here are the topics we'll be working on:
   - Make easy downloadable tools for peers?
     - Alert whenever Alice sees a peer is sending filtered routes?
     - Phone apps?
-
