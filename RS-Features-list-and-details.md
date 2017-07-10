@@ -1,11 +1,11 @@
 
-<table style="undefined;table-layout: fixed; width: 1129px">
+<table style="undefined;table-layout: fixed; width: 1178px">
 <colgroup>
-<col style="width: 193px">
-<col style="width: 449px">
-<col style="width: 49px">
-<col style="width: 61px">
-<col style="width: 377px">
+<col style="width: 203px">
+<col style="width: 469px">
+<col style="width: 50px">
+<col style="width: 63px">
+<col style="width: 393px">
 </colgroup>
   <tr>
     <th>Topic</th>
@@ -16,6 +16,13 @@
   </tr>
   <tr>
     <td>Global features</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
     <td>Scalabitity for the 1500+ peers</td>
     <td></td>
     <td></td>
@@ -39,7 +46,7 @@
     <td></td>
     <td>Multi protocol support: IPv4/IPv6</td>
     <td>+-</td>
-    <td></td>
+    <td>+</td>
     <td>https://tools.ietf.org/html/rfc4760<br>Bird v2 support this</td>
   </tr>
   <tr>
@@ -87,7 +94,7 @@
   <tr>
     <td></td>
     <td>Route Flap Dampening</td>
-    <td></td>
+    <td>-</td>
     <td></td>
     <td>https://tools.ietf.org/html/rfc2439</td>
   </tr>
@@ -103,40 +110,40 @@
     <td>RPKI Validation</td>
     <td>+-</td>
     <td></td>
-<td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator- Bird </td>
+<td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator<br>- Bird &lt;v2: to load ROA entries into BIRD an external tool must be used: rtrlib (https://github.com/rtrlib/bird-rtrlib-cli). The name of the table where send the ROAs to is 'RPKI'.</td>
   </tr>
   <tr>
     <td></td>
     <td>BGPSec Validation</td>
+    <td>-+</td>
     <td></td>
-    <td></td>
-<td>https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13</td>
+<td>https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-23<br>- Bird: external patch exist. Bird-devs have plans to merge code at Bird v2</td>
   </tr>
   <tr>
     <td></td>
     <td>Multi path: Add path</td>
     <td>+</td>
     <td></td>
-<td>https://tools.ietf.org/html/draft-ietf-idr-add-paths-10</td>
+    <td>https://tools.ietf.org/html/rfc7911</td>
   </tr>
   <tr>
     <td></td>
     <td>MRT support</td>
     <td>+-</td>
-    <td></td>
+    <td>+</td>
     <td>https://tools.ietf.org/html/rfc6396</td>
   </tr>
   <tr>
     <td></td>
     <td>TCP-AO</td>
-    <td></td>
+    <td>+</td>
     <td></td>
     <td>https://tools.ietf.org/html/rfc5925</td>
   </tr>
   <tr>
     <td></td>
     <td>TCP MD5 passwords obsoleted by TCP-AO</td>
-    <td></td>
+    <td>+</td>
     <td></td>
     <td>https://tools.ietf.org/html/rfc2385</td>
   </tr>
@@ -151,7 +158,7 @@
     <td></td>
     <td>FlowSpec</td>
     <td>+-</td>
-    <td></td>
+    <td>+</td>
     <td>https://tools.ietf.org/html/rfc5575<br>- starting from Bird v2</td>
   </tr>
   <tr>
@@ -186,7 +193,7 @@
     <td></td>
     <td>BMP</td>
     <td>-</td>
-    <td></td>
+    <td>+</td>
 <td>https://tools.ietf.org/html/draft-ietf-grow-bmp-16<br>- Bird-devs have some plans to implements</td>
   </tr>
   <tr>
@@ -297,60 +304,75 @@
   <tr>
     <td></td>
     <td>client-by-client control over propagation</td>
-    <td></td>
+    <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td rowspan="9">Control and informative communities</td>
+    <td>Control and informative communities</td>
+    <td><br></td>
+    <td><br></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
     <td>prefix/origin ASN present/not present in IRRDB data;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>routes RPKI validity state;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>do (not) announce to any / peer;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>prepend to any / peer;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>add NO_EXPORT / NO_ADVERTISE to any / peer;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>custom informational BGP communities.</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>Classic community support</td>
     <td>+</td>
     <td></td>
     <td>https://tools.ietf.org/html/rfc1997</td>
   </tr>
   <tr>
+    <td></td>
     <td>Extended community support</td>
     <td>+</td>
     <td></td>
     <td>https://tools.ietf.org/html/rfc4360</td>
   </tr>
   <tr>
+    <td></td>
     <td>Large community support</td>
     <td>+</td>
     <td></td>
@@ -358,10 +380,17 @@
   </tr>
   <tr>
     <td>Optional session features on a client-by-client basis</td>
+    <td><br></td>
+    <td><br></td>
+    <td></td>
+    <td><br></td>
+  </tr>
+  <tr>
+    <td></td>
     <td>do not prepend route server own ASN</td>
     <td>+</td>
     <td></td>
-    <td>RFC7947 section 2.2.2.1</td>
+    <td>https://tools.ietf.org/html/rfc7947 section 2.2.2.1</td>
   </tr>
   <tr>
     <td></td>
@@ -371,20 +400,21 @@
     <td></td>
   </tr>
   <tr>
+    <td>Automatic building of clients list</td>
     <td></td>
-    <td>ADD-PATH capability</td>
-    <td>+</td>
     <td></td>
-    <td>RFC7911</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td rowspan="2">Automatic building of clients list</td>
+    <td><br></td>
     <td>integration with IXP-Manager;</td>
     <td>+</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td></td>
     <td>fetch lists from PeeringDB records and Euro-IX member list JSON files.</td>
     <td></td>
     <td></td>
@@ -392,6 +422,13 @@
   </tr>
   <tr>
     <td>Related tools</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><br></td>
     <td>Invalid routes reporter, to log or report invalid routes and their,reject reason.</td>
     <td></td>
     <td></td>
