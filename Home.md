@@ -46,3 +46,13 @@ Prepare a benchmarking setup to realistically test GoBGP and BIRD. The idea is t
   - Make easy downloadable tools for peers?
     - Alert whenever Alice sees a peer is sending filtered routes?
     - Phone apps?
+
+
+# Side Topics
+
+## Move bgperf under the umbrella of EURO-IX
+
+## Standardization of IXP BGP Route Server Community usage
+
+Come up with a good and useful suggestion for classic, extended and large communities at IXP BGP Route Servers. 
+No one else then ECIX using large community yet.
