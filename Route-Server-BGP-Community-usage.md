@@ -8,9 +8,9 @@
 | Well-known NO-ADVERTISE | 65535:65282 | / | / | RFC7947 2.2: pass through
 | BLACKHOLE | 65535:666
 | | | |
-| Prepend PEERAS once (to all) | 65001:0
-| Prepend PEERAS twice (to all) | 65002:0
-| Prepend PEERAS three times (to all) | 65003:0
+| Prepend once (to all) | 65001:0
+| Prepend twice (to all) | 65002:0
+| Prepend three times (to all) | 65003:0
 | Prepend to PEERAS once | 65001:PEERAS
 | Prepend to PEERAS twice | 65002:PEERAS
 | Prepend to PEERAS three times | 65003:PEERAS
