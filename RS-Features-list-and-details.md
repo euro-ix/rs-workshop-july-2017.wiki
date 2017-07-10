@@ -23,22 +23,22 @@
   <tr>
     <td></td>
     <td>Scalabitity for the 1500+ peers</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>+</td>
+    <td>?</td>
+    <td>Bird support 1500 ok, above unknown</td>
   </tr>
   <tr>
     <td></td>
     <td>Single RIB Support</td>
     <td>+</td>
-    <td>+</td>
+    <td>-</td>
     <td></td>
   </tr>
   <tr>
     <td></td>
     <td>Per Peer (Multi) RIB Support</td>
     <td>+</td>
-    <td></td>
+    <td>+</td>
     <td></td>
   </tr>
   <tr>
@@ -51,8 +51,8 @@
   <tr>
     <td></td>
     <td>Fast BGP convergence times (Within milliseconds)</td>
-    <td></td>
-    <td></td>
+    <td>-</td>
+    <td>-</td>
     <td></td>
   </tr>
   <tr>
@@ -66,15 +66,15 @@
     <td></td>
     <td>Tunable Logging &amp; debugging</td>
     <td>+</td>
-    <td>+</td>
+    <td>+-</td>
     <td></td>
   </tr>
   <tr>
     <td></td>
     <td>Configuration: Support for includes, templates and/or peer groups</td>
-    <td></td>
-    <td></td>
-    <td>Bird + for includes</td>
+    <td>+-</td>
+    <td>-+</td>
+    <td>Bird support includes, templates, not support peer groups<br>GoBGP support peer groups</td>
   </tr>
   <tr>
     <td>Additional features</td>
@@ -86,8 +86,8 @@
   <tr>
     <td></td>
     <td>Decent memory requirements</td>
-    <td></td>
-    <td></td>
+    <td>?</td>
+    <td>?</td>
     <td>Less than 64GB</td>
   </tr>
   <tr>
@@ -409,28 +409,7 @@
     <td><br></td>
     <td>integration with IXP-Manager;</td>
     <td>+</td>
-    <td>+</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>fetch lists from PeeringDB records and Euro-IX member list JSON files.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Related tools</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><br></td>
-    <td>Invalid routes reporter, to log or report invalid routes and their,reject reason.</td>
-    <td></td>
-    <td></td>
+    <td>-</td>
     <td></td>
   </tr>
 </table>
