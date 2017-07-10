@@ -17,6 +17,7 @@ Here are the topics we'll be working on:
   - Nexthop = peer
 - RPKI
 - IrrDB
+BGP Filter Guide: http://bgpfilterguide.nlnog.net/guides/bogon_asns/
 
 ## Realistic benchmarks for GoBGP and BIRD 
 
