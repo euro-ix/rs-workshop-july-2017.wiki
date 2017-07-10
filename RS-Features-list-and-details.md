@@ -1,4 +1,3 @@
-
 <table style="undefined;table-layout: fixed; width: 1178px">
 <colgroup>
 <col style="width: 203px">
@@ -86,10 +85,10 @@
   </tr>
   <tr>
     <td></td>
-    <td>Decent memory requirements: Less than 32GB</td>
+    <td>Decent memory requirements</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Less than 32GB?</td>
   </tr>
   <tr>
     <td></td>
@@ -110,14 +109,14 @@
     <td>RPKI Validation</td>
     <td>+-</td>
     <td></td>
-<td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator<br>- Bird &lt;v2: to load ROA entries into BIRD an external tool must be used: rtrlib (https://github.com/rtrlib/bird-rtrlib-cli). The name of the table where send the ROAs to is 'RPKI'.</td>
+    <td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator<br>- Bird &lt;v2: to load ROA entries into BIRD an external tool must be used: rtrlib (https://github.com/rtrlib/bird-rtrlib-cli). The name of the table where send the ROAs to is 'RPKI'.</td>
   </tr>
   <tr>
     <td></td>
     <td>BGPSec Validation</td>
     <td>-+</td>
     <td></td>
-<td>https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-23<br>- Bird: external patch exist. Bird-devs have plans to merge code at Bird v2</td>
+    <td>https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-23<br>- Bird: external patch exist. Bird-devs have plans to merge code at Bird v2</td>
   </tr>
   <tr>
     <td></td>
@@ -180,21 +179,21 @@
     <td>Route refresh (Enhanced Route Refresh)</td>
     <td>+</td>
     <td></td>
-<td>https://tools.ietf.org/html/rfc2918<br>https://tools.ietf.org/html/rfc7313</td>
+    <td>https://tools.ietf.org/html/rfc2918<br>https://tools.ietf.org/html/rfc7313</td>
   </tr>
   <tr>
     <td></td>
     <td>SNMP</td>
     <td>-</td>
     <td></td>
-<td>https://tools.ietf.org/html/draft-ietf-idr-bgp4-mibv2-15</td>
+    <td>https://tools.ietf.org/html/draft-ietf-idr-bgp4-mibv2-15</td>
   </tr>
   <tr>
     <td></td>
     <td>BMP</td>
     <td>-</td>
     <td>+</td>
-<td>https://tools.ietf.org/html/draft-ietf-grow-bmp-16<br>- Bird-devs have some plans to implements</td>
+    <td>https://tools.ietf.org/html/draft-ietf-grow-bmp-16<br>- Bird-devs have some plans to implements</td>
   </tr>
   <tr>
     <td></td>
