@@ -172,7 +172,7 @@
     <td> Support any of: yaml/json/toml/hcl</td>
     <td>-</td>
     <td>+</td>
-    <td>GoBGP supports all</td>
+    <td>GoBGP supports all<br>BIRD doens't supports, but external projects exists:<br>https://github.com/inex/birdseye</td>
   </tr>
   <tr>
     <td></td>
