@@ -5,9 +5,11 @@ RS:RS → Advertise to all (obsolete?)
 0:PEERAS → Do not advertise to PEERAS
 RS:PEERAS → Advertise to PEERAS
 0:RS → Do not advertise
-65535:666 → BLACKHOLE
 65535:65281 → Well-known NO-EXPORT (RFC7947 2.2: pass through)
 65535:65282 → Well-known NO-ADVERTISE (RFC7947 2.2: pass through)
+
+65535:666 → BLACKHOLE
+
 65001:0 → Prepend to all once (PEERAS)
 65002:0 → Prepend to all twice (PEERAS)
 65003:0 → Prepend to all three times (PEERAS)
@@ -24,15 +26,45 @@ RS:PEERAS → Advertise to PEERAS
 65033:RTT → Prepend three times to peers with RTT lower than ms
 
 Extended
-rt:RS:RS → Advertise to all (obsolete?)
-rt:0:PEERAS → Do not advertise to PEERAS
-rt:RS:PEERAS → Advertise to PEERAS
-rt:0:RS → Do not advertise
+ rt:RS:RS → Advertise to all (obsolete?)
+ rt:0:PEERAS → Do not advertise to PEERAS
+ rt:RS:PEERAS → Advertise to PEERAS
+ rt:0:RS → Do not advertise
+
 
 Large
-RS:1:0 → Advertise to all
-RS:0:peer-as → Do not advertise to PEERAS
-RS:1:peer-as → Advertise to PEERAS
-RS:0:0 → Do not advertise
 
-Example: RS:1:peer-as only makes sense in combination with RS:1:0 (→ Announce to anyone except peer-as)
+Action Codes:
+*:*:0 → To all
+*:*:peeras → Only to peeras
+
+RS:0-999:* Operational
+ RS:0-99:* Direct filtering
+  RS:0:peer-as → Do not advertise to PEERAS
+  RS:1:peer-as → Advertise to PEERAS
+  RS:2:ms → Do not announce to peers higher than ms
+  RS:3:ms → Do not announce to peers lower than ms
+   Example: RS:1:peer-as only makes sense in combination with RS:1:0 (→ Announce to anyone except peer-as)
+ RS:100-199:* Path prepending
+  RS:101:PEERAS → Prepend to PEERAS once 
+  RS:102:PEERAS → Prepend to PEERAS twice
+  RS:103:PEERAS → Prepend to PEERAS three times
+  RS:111:ms → Prepend once to peers higher than ms
+  RS:112:ms → Prepend twice to peers higher than ms
+  RS:113:ms → Prepend three times to peers higher than ms
+  RS:121:ms → Prepend once to peers lower than ms
+  RS:122:ms → Prepend twice to peers lower than ms
+  RS:123:ms → Prepend three times to peers lower than ms
+ RS:900-999:* → IXP specific
+RS:1000-1999: Informational
+ RS:1000:1 RPKI VALID
+ RS:1000:2 RPKI UNKNOWN
+ RS:1000:3-* RPKI INVALID BECAUSE OF $REASON
+ RS:1001:1 IRRDB VALID
+ RS:1001:2 IRRDB NOT CHECKED
+ RS:1001:3 IRRDB INVALID ORIGIN AS
+ RS:1001:4 IRRDB INVALID PREFIX FOR ORIGIN AS
+ RS:1001:5 MORE SPECIFIC THAN IRRDB
+ RS:1002:1 TRACER (RS #)
+ RS:1003:ms measured RTT for advertising peer
+ RS:1100-1199:* Filter reason
