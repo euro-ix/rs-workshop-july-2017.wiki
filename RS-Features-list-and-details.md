@@ -25,7 +25,7 @@
     <td>Scalabitity for the 1500+ peers</td>
     <td>+</td>
     <td>?</td>
-    <td>Bird support 1500 ok, above unknown</td>
+    <td>Bird support 1500 ok, above is unknown</td>
   </tr>
   <tr>
     <td></td>
