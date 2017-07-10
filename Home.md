@@ -56,3 +56,5 @@ Prepare a benchmarking setup to realistically test GoBGP and BIRD. The idea is t
 
 Come up with a good and useful suggestion for classic, extended and large communities at IXP BGP Route Servers. 
 No one else then ECIX using large community yet.
+
+Use of BGP Large Communities: https://tools.ietf.org/html/rfc8195
