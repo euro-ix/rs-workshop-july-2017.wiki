@@ -27,6 +27,8 @@ Prepare a benchmarking setup to realistically test GoBGP and BIRD. The idea is t
 * Setup the benchmarking setup.
 * Carry out benchmarks.
 
+RS Bird and GoBGP features comparison: https://github.com/euro-ix/rs-workshop-july-2017/wiki/RS-Features-list-and-details 
+
 ## Additional features for LG Alice
 - Alice? who the bleep is Alice?
 - Installing and configuring Alice-LG/Birdwatcher/BIRD
