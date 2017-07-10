@@ -176,6 +176,13 @@
   </tr>
   <tr>
     <td></td>
+    <td> Support any of: yaml/json/toml/hcl</td>
+    <td>-</td>
+    <td>+</td>
+    <td>GoBGP supports all</td>
+  </tr>
+  <tr>
+    <td></td>
     <td>Route refresh (Enhanced Route Refresh)</td>
     <td>+</td>
     <td>+</td>
