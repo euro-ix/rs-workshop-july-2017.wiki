@@ -1,4 +1,4 @@
-<table style="undefined;table-layout: fixed; width: 1178px">
+<table>
 <colgroup>
 <col style="width: 203px">
 <col style="width: 469px">
