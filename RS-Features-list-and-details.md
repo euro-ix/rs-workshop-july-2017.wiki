@@ -1,11 +1,4 @@
 <table>
-<colgroup>
-<col style="width: 203px">
-<col style="width: 469px">
-<col style="width: 50px">
-<col style="width: 63px">
-<col style="width: 393px">
-</colgroup>
   <tr>
     <th>Topic</th>
     <th>Feature</th>
