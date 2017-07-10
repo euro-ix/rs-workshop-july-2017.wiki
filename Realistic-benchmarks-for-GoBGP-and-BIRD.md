@@ -37,6 +37,8 @@ export PYTHONPATH="`pwd`"
 deactivate
 ```
 
+If you want you may install virtualenvwrapper to ease the setup of your development environment. You may add ``export PYTHONPATH="`pwd`"``to the post-activate hook of virtualenvwrapper.
+
 If you start working again on the project do:
 
 ``` source ~/.virtualenvs/arouteserver/bin/activate
