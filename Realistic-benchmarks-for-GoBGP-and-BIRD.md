@@ -16,14 +16,15 @@ Log into the VM:
 Then follow the instructions from [ARouteServer documentation](https://arouteserver.readthedocs.io/en/latest/). These are:
 
 ```sudo apt-get install python-virtualenv
-# setup a virtualenv in the current users home directory, change path if desired
+# setup a virtualenv in the current users home directory, change path if desired, use virtualenvwrapper if desired.
+# the basic way to set it up
 mkdir -p ~/.virtualenvs/arouteserver
 virtualenv ~/.virtualenvs/arouteserver
 source ~/.virtualenvs/arouteserver/bin/activate
 
-# clone repository
+# clone repository. Hint: do not use `~/arouteserver` as this is the default configuration directory. E.g. use `~/development/arouteserver` or something similar.
 git clone https://github.com/pierky/arouteserver.git
-cd arouteserver/
+cd ~/development/arouteserver.
 
 # install requirements through pip
 pip install -r requirements.txt
@@ -31,17 +32,22 @@ pip install -r requirements.txt
 # before running any ARouteServer command you need to tell the python interpreter where to find the sources
 export PYTHONPATH="`pwd`"
 
-# run your commands
+# setup ARouteServer on your system, see hints below
+./scripts/arouteserver setup
 
 # finish working on arouteserver
 deactivate
 ```
 
-If you want you may install virtualenvwrapper to ease the setup of your development environment. You may add ``export PYTHONPATH="`pwd`"``to the post-activate hook of virtualenvwrapper.
+If you want you may install virtualenvwrapper to ease the setup of your development environment. You may add ``export PYTHONPATH="`pwd`"``to the post-activate hook of virtualenvwrapper. Then all you have to do is `cd ~/development/arouteserver` and `workon arouteserver`.
 
-If you start working again on the project do:
+Else, if you start working again on the project do:
 
 ``` source ~/.virtualenvs/arouteserver/bin/activate
 cd  ./arouteserver
 export PYTHONPATH="`pwd`"
 ```
+
+### Building the program configuration
+
+ARouteServer program configuration can be entered manually or generated from various sources (Euro-IX JSON, etc.). source PeeringDB is not meant to generate ready to use configurations as the data quality in PeeringDB has large variations. These need to be inspected manually for sure!
