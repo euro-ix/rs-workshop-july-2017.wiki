@@ -33,57 +33,56 @@ Action Codes:
     Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
 |Range|Description|Notes|
+| :----- | :------: | :------: |
 |RS:0-99:*|Direct filtering| x |
-
-
-  RS:0:PEERAS → Do not advertise to PEERAS
-  RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)
-  RS:2:ms → Do not announce to peers higher than ms
-  RS:3:ms → Do not announce to peers lower than ms
- RS:100-199:* Path prepending
-  RS:101:PEERAS → Prepend to PEERAS once
-  RS:102:PEERAS → Prepend to PEERAS twice
-  RS:103:PEERAS → Prepend to PEERAS three times
-  RS:111:ms → Prepend once to peers higher than ms
-  RS:112:ms → Prepend twice to peers higher than ms
-  RS:113:ms → Prepend three times to peers higher than ms
-  RS:121:ms → Prepend once to peers lower than ms
-  RS:122:ms → Prepend twice to peers lower than ms
-  RS:123:ms → Prepend three times to peers lower than ms
-  RS:666:* → RESERVED RFC 7999
- RS:900-999:* → IXP specific
- RS:1000-1999: Informational
-  RS:1000:1 RPKI VALID
-  RS:1000:2 RPKI UNKNOWN
-  RS:1000:3-* RPKI INVALID BECAUSE OF $REASON
-  RS:1001:1 IRRDB VALID
-  RS:1001:2 IRRDB NOT CHECKED
-  RS:1001:3 IRRDB INVALID ORIGIN AS
-  RS:1001:4 IRRDB INVALID PREFIX FOR ORIGIN AS
-  RS:1001:5 MORE SPECIFIC THAN IRRDB
-  RS:1002:1-* TRACER (RS #)
-  RS:1003:ms measured RTT for advertising peer
-  RS:1100-1199:* Filter reason
-   RS:1101:1 Prefix length too long
-   RS:1101:2 Prefix length too short
-   RS:1101:3 Bogon Prefix
-   RS:1101:4 Bogon AS
-   RS:1101:5 AS path too long
-   RS:1101:6 AS path too short
-   RS:1101:7 as-path.first != peeras
-   RS:1101:8 next hop IP != peer IP
-   RS:1102:1 Advertising peer does not want you to receive prefix
-   RS:1102:2 You do not want to receive prefix from advertising peer
-  RS:1200-1299:* Geolocation for advertising peer
-   RS:1201:<ISO COUNTRY CODE>
-   RS:1202:<PEERINGDB DATACENTER ID>
-   RS:1203:<REMOTE PEERING YES/NO>
-   RS:1204:<REGION CODE>
-  RS:1300-1399 Anycast
-   RS:1301:1 Prefix is Anycast
-  RS:1400-1499 Traffic/Network type of peer
-   RS:1400:1 Traffic mostly inbound
-   RS:1400:2 Traffic mostly outbound
-  RS:1500-1599 BGP capabilities
-   RS:1500:* 4B ASN, Flowspec, addpath, ...
-   RS:1600-1699 Port speed
+|  RS:0:PEERAS → Do not advertise to PEERAS||
+|  RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)||
+|  RS:2:ms → Do not announce to peers higher than ms||
+|  RS:3:ms → Do not announce to peers lower than ms||
+|  RS:100-199:* Path prepending||
+|  RS:101:PEERAS → Prepend to PEERAS once||
+|  RS:102:PEERAS → Prepend to PEERAS twice||
+|  RS:103:PEERAS → Prepend to PEERAS three times||
+|  RS:111:ms → Prepend once to peers higher than ms||
+|  RS:112:ms → Prepend twice to peers higher than ms||
+|  RS:113:ms → Prepend three times to peers higher than ms||
+|  RS:121:ms → Prepend once to peers lower than ms||
+|  RS:122:ms → Prepend twice to peers lower than ms||
+|  RS:123:ms → Prepend three times to peers lower than ms||
+|  RS:666:* → RESERVED RFC 7999||
+| RS:900-999:* → IXP specific||
+| RS:1000-1999: Informational||
+|  RS:1000:1 RPKI VALID||
+|  RS:1000:2 RPKI UNKNOWN||
+|  RS:1000:3-* RPKI INVALID BECAUSE OF $REASON||
+|  RS:1001:1 IRRDB VALID||
+|  RS:1001:2 IRRDB NOT CHECKED||
+|  RS:1001:3 IRRDB INVALID ORIGIN AS||
+|  RS:1001:4 IRRDB INVALID PREFIX FOR ORIGIN AS||
+|  RS:1001:5 MORE SPECIFIC THAN IRRDB||
+|  RS:1002:1-* TRACER (RS #)||
+|  RS:1003:ms measured RTT for advertising peer||
+|  RS:1100-1199:* Filter reason||
+|   RS:1101:1 Prefix length too long||
+|   RS:1101:2 Prefix length too short||
+|   RS:1101:3 Bogon Prefix||
+|   RS:1101:4 Bogon AS||
+|   RS:1101:5 AS path too long||
+|   RS:1101:6 AS path too short||
+|   RS:1101:7 as-path.first != peeras||
+|   RS:1101:8 next hop IP != peer IP||
+|   RS:1102:1 Advertising peer does not want you to receive prefix||
+|   RS:1102:2 You do not want to receive prefix from advertising peer||
+|  RS:1200-1299:* Geolocation for advertising peer||
+|   RS:1201:<ISO COUNTRY CODE>||
+|   RS:1202:<PEERINGDB DATACENTER ID>||
+|   RS:1203:<REMOTE PEERING YES/NO>||
+|   RS:1204:<REGION CODE>||
+|  RS:1300-1399 Anycast||
+|   RS:1301:1 Prefix is Anycast||
+|  RS:1400-1499 Traffic/Network type of peer||
+|   RS:1400:1 Traffic mostly inbound||
+|   RS:1400:2 Traffic mostly outbound||
+|  RS:1500-1599 BGP capabilities||
+|   RS:1500:* 4B ASN, Flowspec, addpath, ...||
+|   RS:1600-1699 Port speed||
