@@ -29,7 +29,7 @@ You probably also want to define specific communities which you can add to a rou
     define pathTooLong = 5;                     # AS path length is longer than 64
     define firstASNotPeer = 7;                  # First AS in path is not the same as the Peer AS
     define nextHopNotPeerIp = 8;                # advertised nexthop address is not the same as the peer
-    define IXPHijack = 101;                     # ECIX prefix hijack
+    define IXPHijack = 101;                     # IXP prefix hijack
 
 ## Ranges
 ### Your own IXP peering LAN prefix
