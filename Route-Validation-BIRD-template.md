@@ -6,6 +6,8 @@ usually you would like to define your constants somewhere at the beginning of yo
 
 ### Constants
     define RSasn = 65536;
+    define ipv4MaxPrefLen = 24;
+    define ipv6MaxPrefLen = 64;
 
     ### Filtered communities
     define filteredRoute = 1101;                # (RSasn:1101:reason) This route was filtered
