@@ -20,9 +20,8 @@ usually you would like to define your constants somewhere at the beginning of yo
     define irrdbFailPrefixNotInOriginAs = 9;    # Prefix not found in IRRDB for Origin AS
     define nextHopNotPeerIp = 10;               # advertised nexthop address is not the same as the peer
 
-### ranges
-
-    # your own IXP's peering LAN prefixes
+## Ranges
+### Your own IXP peering LAN prefix
     {% if bird6 %}
     define IXP_net = [
         2001:7F8:8::/64,
@@ -44,6 +43,7 @@ usually you would like to define your constants somewhere at the beginning of yo
     ]; 
 
 ### IP Bogon definitions
+    {% if bird6 %}
     define ip_bogons = [
         0000::/8+,
         0100::/8+,
@@ -65,7 +65,7 @@ usually you would like to define your constants somewhere at the beginning of yo
         FEC0::/10+,
         FF00::/8+ 
     ];
-
+    {% else %}
     define ip_bogons = [
         0.0.0.0/0, 
         0.0.0.0/8+, 
@@ -169,7 +169,7 @@ usually you would like to define your constants somewhere at the beginning of yo
 Peer configuration
     protocol bgp 'AS1234' {
         debug {events, states};
-        description  "PEER AS65537 192.0.2.1 example_corp"; 
+        description "PEER AS65537 192.0.2.1 example_corp"; 
         local as RSasn;
         neighbor 1.2.3.4 as 65537;
         rs client;
