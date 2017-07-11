@@ -31,7 +31,11 @@ You probably also want to define specific communities which you can add to a rou
 
 ## Ranges
 ### Your own IXP peering LAN prefix
-    {% if bird6 %}
+Normally you would not want anyone to advertise your peering LAN prefixes to the Internet, it might look a bit silly if you would not filter out your own Peering LAN prefixes when someone announces these to your own Route Server. 
+
+In the following example we create a list of all ECIX peering LAN prefixes which we will later use in the actual import filter.
+
+IPv6:
     define IXP_net = [
         2001:7F8:8::/64,
         2001:7f8:8:5::/64,
@@ -39,9 +43,10 @@ You probably also want to define specific communities which you can add to a rou
         2001:7f8:8:15::/64,
         2001:7f8:8:20::/64,
         2001:7f8:8:25::/64,
-        2001:7f8:2c:1000::/64
+        2001:748:2c:1000::/64
     ];
-    {% else %}
+
+IPv4:
     define IXP_net = [
         194.146.118.0/24,
         194.9.117.0/24,
