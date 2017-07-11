@@ -1,7 +1,7 @@
 This template shows you how you can set up BIRD 1.6.3 Import filters which are commonly used on a Route Server. Obviously this is just an example.
 
 The import filters which are discussed here are:
- - prefix Too Long
+ - Prefix length
  - IP bogons
  - AS bogons
  - AS path Too Long
@@ -9,7 +9,9 @@ The import filters which are discussed here are:
  - The nextis different then the advertising peer IP
  - The advertised prefix belongs to our Peering LAN
 
-usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
+Usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
+
+You probably also want to define specific communities swhich you add to a route just before you filter them so that you can identify why a route was filtered. This does mean that you need to keep filtered routes which is the following command in your peer configurations: `import keep filtered on;`.
 
 ### Constants
     define RSasn = 65536;
@@ -17,7 +19,7 @@ usually you would like to define your constants somewhere at the beginning of yo
     define ipv6MaxPrefLen = 64;
     define ASMaxPathLen = 64;
 
-    ### Filtered communities
+    ### Communities showing why a route was filtered
     define filteredRoute = 1101;                # (RSasn:1101:reason) This route was filtered
     define prefixTooLong = 1;                   # Prefix is too long
     define ipBogon = 3;                         # An IP Bogon was detected
