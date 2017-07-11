@@ -58,17 +58,17 @@ Range of communities to advertise to route server in order to take some action w
 
 |Range|Description|Notes|
 | :----- | :------: | :------: |
-|  RS:1000:1 RPKI VALID||
-|  RS:1000:2 RPKI UNKNOWN||
+|  RS:1000:1 RPKI VALID| RS checked prefix RPKI and is VALID|
+|  RS:1000:2 RPKI UNKNOWN| RS checked prefix and is UNKNOWN|
 |  RS:1000:3-* RPKI INVALID BECAUSE OF $REASON||
-|  RS:1001:1 IRRDB VALID||
-|  RS:1001:2 IRRDB NOT CHECKED||
-|  RS:1001:3 IRRDB INVALID ORIGIN AS||
-|  RS:1001:4 IRRDB INVALID PREFIX FOR ORIGIN AS||
-|  RS:1001:5 MORE SPECIFIC THAN IRRDB||
-|  RS:1002:1-* TRACER (RS #)||
-|  RS:1003:ms measured RTT for advertising peer||
-|  RS:1100-1199:* Filter reason||
+|  RS:1001:1 IRRDB VALID|Prefix exists in IRRDB|
+|  RS:1001:2 IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
+|  RS:1001:3 IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET|
+|  RS:1001:4 IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS|
+|  RS:1001:5 MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists for this origin AS|
+|  RS:1002:1-* TRACER (RS #)|IXP assigned ID for route server instance|
+|  RS:1003:ms measured RTT for advertising peer|IXP measured round trip time for peer in ms|
+|  RS:1100-1199:* Filter reason|Prefix was filtered by RS policy. For filter debug purposes - peers may not see these communities except for example in looking glass/portal for route server.|
 |   RS:1101:1 Prefix length too long||
 |   RS:1101:2 Prefix length too short||
 |   RS:1101:3 Bogon Prefix||
@@ -77,8 +77,8 @@ Range of communities to advertise to route server in order to take some action w
 |   RS:1101:6 AS path too short||
 |   RS:1101:7 as-path.first != peeras||
 |   RS:1101:8 next hop IP != peer IP||
-|   RS:1102:1 Advertising peer does not want you to receive prefix||
-|   RS:1102:2 You do not want to receive prefix from advertising peer||
+|   RS:1102:1 Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
+|   RS:1102:2 You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
 |  RS:1200-1299:* Geolocation for advertising peer||
 |   RS:1201:<ISO COUNTRY CODE>||
 |   RS:1202:<PEERINGDB DATACENTER ID>||
