@@ -15,8 +15,8 @@ The import filters which are discussed here are:
 Usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
 
     define RSasn = 65536;
-    define ipv4MaxPrefLen = 24;  RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
-    define ipv6MaxPrefLen = 48;  RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
+    define ipv4MaxPrefLen = 24;                 # RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
+    define ipv6MaxPrefLen = 48;                 # RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
     define ASMaxPathLen = 64;
 
 ### Communities showing why a route was filtered
