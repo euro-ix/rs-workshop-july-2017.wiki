@@ -54,7 +54,7 @@ RS Bird and GoBGP features comparison: https://github.com/euro-ix/rs-workshop-ju
 
 # Side Topics
 
-## Move bgperf under the umbrella of EURO-IX
+## Discuss moving bgperf under the umbrella of EURO-IX
 
 ## Standardization of IXP BGP Route Server Community usage
 
