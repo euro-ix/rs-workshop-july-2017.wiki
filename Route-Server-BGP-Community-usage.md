@@ -31,6 +31,7 @@ Action Codes:
 ```
 * RS:0-999:* **Operational**
     Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
+
 |Range|Description|Notes|
 |RS:0-99:*|Direct filtering| x |
 
