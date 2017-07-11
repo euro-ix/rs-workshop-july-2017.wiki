@@ -57,7 +57,7 @@ Range of communities to advertise to route server in order to take some action w
 ### `RS:1000-1999:` **Informational**
 
 |Range|Description|Notes|
-| :----- | :------: | :------: |
+| :--------------- | :---------------: | :------: |
 |  RS:1000:1 RPKI VALID| RS checked prefix RPKI and is VALID|
 |  RS:1000:2 RPKI UNKNOWN| RS checked prefix and is UNKNOWN|
 |  RS:1000:3-* RPKI INVALID BECAUSE OF $REASON||
