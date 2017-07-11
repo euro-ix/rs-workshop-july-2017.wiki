@@ -6,9 +6,8 @@ usually you would like to define your constants somewhere at the beginning of yo
 
 ### Constants
 `
+### Global
 define RSasn = 65536;
-define PrefixAccepted = true;
-define PrefixRejected = false;
 
 ### Filtered communities
 define filteredRoute = 65666;               # (RSasn:65666:reason) This route was filtered
