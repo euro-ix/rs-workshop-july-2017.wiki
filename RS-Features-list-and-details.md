@@ -21,7 +21,7 @@
     <td>+</td>
     <td>?</td>
     <td>?</td>
-    <td>Bird support 1500 ok, above unknown<br>OpenBGPd has long convergence time, need to test latest version (especially when filtering)</td>
+    <td>Bird support 1500 ok, above unknown<br>OpenBGPd has long convergence time, need to test latest version (especially with filtering)</td>
   </tr>
   <tr>
     <td></td>
@@ -53,7 +53,7 @@
     <td>-</td>
     <td>-</td>
     <td>-</td>
-    <td>OpenBGPd has long convergence time, need to test latest version (especially when filtering)</td>
+    <td>OpenBGPd has long convergence time, need to test latest version (especially with filtering)</td>
   </tr>
   <tr>
     <td></td>
@@ -117,7 +117,7 @@
     <td>+-</td>
     <td>+</td>
     <td>-</td>
-    <td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator<br>- Bird &lt;v2: to load ROA entries into BIRD an external tool must be used: rtrlib (https://github.com/rtrlib/bird-rtrlib-cli). The name of the table where send the ROAs to is 'RPKI'.</td>
+    <td>https://tools.ietf.org/html/rfc6810<br>https://tools.ietf.org/html/rfc6811<br>- Bird v2 has direct communication with RPKI validator<br>- Bird less v2: to load ROA entries into BIRD an external tool must be used: rtrlib (https://github.com/rtrlib/bird-rtrlib-cli). The name of the table where send the ROAs to is 'RPKI'.</td>
   </tr>
   <tr>
     <td></td>
