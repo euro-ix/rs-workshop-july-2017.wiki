@@ -8,7 +8,7 @@ The import filters which are discussed here are:
  - AS bogons
  - AS path Too Long
  - The first ASN in AS_Path different then the advertising peer
- - The nextis different then the advertising peer IP
+ - The next hop IP is different from the advertising peer IP
  - The advertised prefix belongs to our Peering LAN
 
 ### Constants
