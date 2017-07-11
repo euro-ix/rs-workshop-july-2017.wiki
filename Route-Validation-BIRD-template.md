@@ -166,7 +166,7 @@ usually you would like to define your constants somewhere at the beginning of yo
         accept;
     }
 
-Peer configuration
+### Peer configuration
     protocol bgp 'AS1234' {
         debug {events, states};
         description "PEER AS65537 192.0.2.1 example_corp"; 
