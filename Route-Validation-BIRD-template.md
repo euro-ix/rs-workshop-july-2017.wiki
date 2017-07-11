@@ -108,13 +108,13 @@ usually you would like to define your constants somewhere at the beginning of yo
 
     #remove prefixes longer then /24 or /64
         {% if bird6 %}
-        if (net.len > 64) then {
+        if (net.len > ipv6MaxPrefLen) then {
             print "REJECTING: ",net.ip,"/",net.len," received from ",from,": Prefix is longer than 64: ",net.len,"!";
             bgp_large_community.add((RSasn,filteredRoute,prefixTooLong));
             return false;
         }
         {% else %}
-        if (net.len > 24) then {
+        if (net.len > ipv4MaxPrefLen) then {
             print "REJECTING: ",net.ip,"/",net.len," received from ",from,": Prefix is longer than 24: ",net.len,"!";
             bgp_large_community.add((RSasn,filteredRoute,prefixTooLong));
             return false;
