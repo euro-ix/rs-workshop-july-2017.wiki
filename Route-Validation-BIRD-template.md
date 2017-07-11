@@ -5,23 +5,20 @@ The import filters which are discussed here are:
 usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
 
 ### Constants
-`
-### Global
-define RSasn = 65536;
+    define RSasn = 65536;
 
-### Filtered communities
-define filteredRoute = 65666;               # (RSasn:65666:reason) This route was filtered
-define ipBogon = 1;                         # An IP Bogon was detected
-define prefixTooLong6 = 2;                  # Prefix is longer than 64
-define prefixTooLong4 = 3;                  # Prefix is longer than 24
-define bogonASN = 4;                        # AS path contains a bogon AS
-define pathTooLong = 5;                     # AS path length is longer than 64
-define firstASNotPeer = 6;                  # First AS in path is not the same as the Peer AS
-define ECIXHijack = 7;                      # ECIX prefix hijack
-define irrdbFailOriginAS = 8;               # Origin AS not found in IRRDB for Peer AS-SET
-define irrdbFailPrefixNotInOriginAs = 9;    # Prefix not found in IRRDB for Origin AS
-define nextHopNotPeerIp = 10;               # advertised nexthop address is not the same as the peer
-`
+    ### Filtered communities
+    define filteredRoute = 65666;               # (RSasn:65666:reason) This route was filtered
+    define ipBogon = 1;                         # An IP Bogon was detected
+    define prefixTooLong6 = 2;                  # Prefix is longer than 64
+    define prefixTooLong4 = 3;                  # Prefix is longer than 24
+    define bogonASN = 4;                        # AS path contains a bogon AS
+    define pathTooLong = 5;                     # AS path length is longer than 64
+    define firstASNotPeer = 6;                  # First AS in path is not the same as the Peer AS
+    define ECIXHijack = 7;                      # ECIX prefix hijack
+    define irrdbFailOriginAS = 8;               # Origin AS not found in IRRDB for Peer AS-SET
+    define irrdbFailPrefixNotInOriginAs = 9;    # Prefix not found in IRRDB for Origin AS
+    define nextHopNotPeerIp = 10;               # advertised nexthop address is not the same as the peer
 
 ### ranges
 
