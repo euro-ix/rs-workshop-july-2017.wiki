@@ -48,9 +48,10 @@ define IXP_net = [
     62.69.146.0/23,
     194.59.190.0/24
 ]; 
+`
 
-# IP Bogon definitions
-{% if bird6 %}
+IP Bogon definitions
+`
 define ip_bogons = [
     0000::/8+,
     0100::/8+,
@@ -72,7 +73,9 @@ define ip_bogons = [
     FEC0::/10+,
     FF00::/8+ 
 ];
-{% else %}
+`
+
+`
 define ip_bogons = [
     0.0.0.0/0, 
     0.0.0.0/8+, 
@@ -91,8 +94,10 @@ define ip_bogons = [
     240.0.0.0/4
 ];
 {% endif %}
+`
 
 # Bogon ASN definition
+`
 define asn_bogons = [
                       0,                      # RFC 7607
                       23456,                  # RFC 4893 AS_TRANS
