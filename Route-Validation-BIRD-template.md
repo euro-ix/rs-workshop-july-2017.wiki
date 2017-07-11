@@ -1,5 +1,7 @@
 This template shows you how you can set up BIRD 1.6.3 Import filters which are commonly used on a Route Server. Obviously this is just an example.
 
+The bogon ASNs and bogon IP prefixes we use were sourced from: http://bgpfilterguide.nlnog.net/guides
+
 The import filters which are discussed here are:
  - Prefix length
  - IP bogons
