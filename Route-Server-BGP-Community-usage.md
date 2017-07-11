@@ -28,9 +28,11 @@
 Action Codes:
 *:*:0 → To all
 *:*:PEERAS → Only to PEERAS
-
-RS:0-999:* Operational
- RS:0-99:* Direct filtering
+```
+* RS:0-999:* **Operational**
+    Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
+|Range|Description|Notes|
+|RS:0-99:*|Direct filtering| x |
   RS:0:PEERAS → Do not advertise to PEERAS
   RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)
   RS:2:ms → Do not announce to peers higher than ms
@@ -82,4 +84,3 @@ RS:0-999:* Operational
   RS:1500-1599 BGP capabilities
    RS:1500:* 4B ASN, Flowspec, addpath, ...
    RS:1600-1699 Port speed
-```
