@@ -50,9 +50,14 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:121:ms → Prepend once to peers lower than ms||
 |  RS:122:ms → Prepend twice to peers lower than ms||
 |  RS:123:ms → Prepend three times to peers lower than ms||
-|  RS:666:* → RESERVED RFC 7999||
-| RS:900-999:* → IXP specific||
-| RS:1000-1999: Informational||
+|  RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
+
+### `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
+
+### `RS:1000-1999:` **Informational**
+
+|Range|Description|Notes|
+| :----- | :------: | :------: |
 |  RS:1000:1 RPKI VALID||
 |  RS:1000:2 RPKI UNKNOWN||
 |  RS:1000:3-* RPKI INVALID BECAUSE OF $REASON||
