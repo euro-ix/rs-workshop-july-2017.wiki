@@ -8,17 +8,14 @@ usually you would like to define your constants somewhere at the beginning of yo
     define RSasn = 65536;
 
     ### Filtered communities
-    define filteredRoute = 65666;               # (RSasn:65666:reason) This route was filtered
-    define ipBogon = 1;                         # An IP Bogon was detected
-    define prefixTooLong6 = 2;                  # Prefix is longer than 64
-    define prefixTooLong4 = 3;                  # Prefix is longer than 24
+    define filteredRoute = 1101;                # (RSasn:1101:reason) This route was filtered
+    define prefixTooLong = 1;                   # Prefix is too long
+    define ipBogon = 3;                         # An IP Bogon was detected
     define bogonASN = 4;                        # AS path contains a bogon AS
     define pathTooLong = 5;                     # AS path length is longer than 64
-    define firstASNotPeer = 6;                  # First AS in path is not the same as the Peer AS
-    define ECIXHijack = 7;                      # ECIX prefix hijack
-    define irrdbFailOriginAS = 8;               # Origin AS not found in IRRDB for Peer AS-SET
-    define irrdbFailPrefixNotInOriginAs = 9;    # Prefix not found in IRRDB for Origin AS
-    define nextHopNotPeerIp = 10;               # advertised nexthop address is not the same as the peer
+    define firstASNotPeer = 7;                  # First AS in path is not the same as the Peer AS
+    define nextHopNotPeerIp = 8;                # advertised nexthop address is not the same as the peer
+    define IXPHijack = 101;                     # ECIX prefix hijack
 
 ## Ranges
 ### Your own IXP peering LAN prefix
@@ -111,13 +108,13 @@ usually you would like to define your constants somewhere at the beginning of yo
         {% if bird6 %}
         if (net.len > 64) then {
             print "REJECTING: ",net.ip,"/",net.len," received from ",from,": Prefix is longer than 64: ",net.len,"!";
-            bgp_large_community.add((RSasn,filteredRoute,prefixTooLong6));
+            bgp_large_community.add((RSasn,filteredRoute,prefixTooLong));
             return false;
         }
         {% else %}
         if (net.len > 24) then {
             print "REJECTING: ",net.ip,"/",net.len," received from ",from,": Prefix is longer than 24: ",net.len,"!";
-            bgp_large_community.add((RSasn,filteredRoute,prefixTooLong4));
+            bgp_large_community.add((RSasn,filteredRoute,prefixTooLong));
             return false;
         }
         {% endif %}
