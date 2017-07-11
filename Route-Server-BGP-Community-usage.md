@@ -33,6 +33,8 @@ Action Codes:
     Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 |Range|Description|Notes|
 |RS:0-99:*|Direct filtering| x |
+
+
   RS:0:PEERAS → Do not advertise to PEERAS
   RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)
   RS:2:ms → Do not announce to peers higher than ms
