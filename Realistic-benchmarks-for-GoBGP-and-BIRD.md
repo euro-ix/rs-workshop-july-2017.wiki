@@ -51,3 +51,9 @@ export PYTHONPATH="`pwd`"
 ### Building the program configuration
 
 ARouteServer program configuration can be entered manually or generated from various sources (Euro-IX JSON, etc.). source PeeringDB is not meant to generate ready to use configurations as the data quality in PeeringDB has large variations. These need to be inspected manually for sure!
+
+#### Build configuration based on EURO-IX JSON
+`$ ./scripts/arouteserver clients-from-euroix --cfg /home/user/arouteserver.yml --url file:///home/user/euroix.json 1 --vlan 1 -o /home/user/arouteserver/clients.yml
+
+#### Generate GoBGP config
+`$ ./scripts/arouteserver gobgp --cfg /home/user/arouteserver/arouteserver.yml --ip-ver 4 -o /tmp/gobgp_with_filters.conf`
