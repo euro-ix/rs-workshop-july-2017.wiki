@@ -4,13 +4,13 @@ The import filters which are discussed here are:
 
 usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
 
+### Constants
 `
-# Constants
 define RSasn = 65536;
 define PrefixAccepted = true;
 define PrefixRejected = false;
 
-# Filtered communities
+### Filtered communities
 define filteredRoute = 65666;               # (RSasn:65666:reason) This route was filtered
 define ipBogon = 1;                         # An IP Bogon was detected
 define prefixTooLong6 = 2;                  # Prefix is longer than 64
@@ -24,8 +24,7 @@ define irrdbFailPrefixNotInOriginAs = 9;    # Prefix not found in IRRDB for Orig
 define nextHopNotPeerIp = 10;               # advertised nexthop address is not the same as the peer
 `
 
-# Now we can define some lists of prefixes and ASNs which we would like to filter out.
-# Make sure that you only the correct IP family.
+### ranges
 
 `
 # your own IXP's peering LAN prefixes
@@ -50,7 +49,7 @@ define IXP_net = [
 ]; 
 `
 
-IP Bogon definitions
+### IP Bogon definitions
 `
 define ip_bogons = [
     0000::/8+,
@@ -96,7 +95,7 @@ define ip_bogons = [
 {% endif %}
 `
 
-# Bogon ASN definition
+### Bogon ASN definition
 `
 define asn_bogons = [
                       0,                      # RFC 7607
@@ -111,7 +110,7 @@ define asn_bogons = [
 ];
 `
 
-Import Functions
+### Import Functions
 `
 function importScrub(int peeras) {
 
