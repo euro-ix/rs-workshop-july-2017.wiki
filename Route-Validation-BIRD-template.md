@@ -17,7 +17,7 @@ Usually you would like to define your constants somewhere at the beginning of yo
     define RSasn = 65536;
     define ipv4MaxPrefLen = 24;                 # RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
     define ipv6MaxPrefLen = 48;                 # RFC 7454  section 6.1.3.  "Prefixes That Are Too Specific"
-    define ASMaxPathLen = 64;
+    define ASMaxPathLen = 64;                   # This number is not a universal truth, but we can assuem that a path this ling must be the result of a misconfiguration  
 
 ### Communities showing why a route was filtered
 You probably also want to define specific communities which you can add to a route just before you filter them. This enables you to easily identify why a route was filtered with `show route filtered all`. This does mean that you need to keep filtered routes which is the following command in your peer configurations: `import keep filtered on;`.
