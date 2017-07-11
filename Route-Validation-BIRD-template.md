@@ -1,6 +1,13 @@
-This template shows you how you could set up BIRD 1.6.3 Import filters which are commonly used on a Route Server. Obviously this is just an example.
+This template shows you how you can set up BIRD 1.6.3 Import filters which are commonly used on a Route Server. Obviously this is just an example.
 
 The import filters which are discussed here are:
+ - prefix Too Long
+ - IP bogons
+ - AS bogons
+ - AS path Too Long
+ - The first ASN in AS_Path different then the advertising peer
+ - The nextis different then the advertising peer IP
+ - The advertised prefix belongs to our Peering LAN
 
 usually you would like to define your constants somewhere at the beginning of your BIRD configuration so that you can easily turn the knobs of your BIRD configuration.
 
@@ -8,6 +15,7 @@ usually you would like to define your constants somewhere at the beginning of yo
     define RSasn = 65536;
     define ipv4MaxPrefLen = 24;
     define ipv6MaxPrefLen = 64;
+    define ASMaxPathLen = 64;
 
     ### Filtered communities
     define filteredRoute = 1101;                # (RSasn:1101:reason) This route was filtered
@@ -129,7 +137,7 @@ usually you would like to define your constants somewhere at the beginning of yo
         }
 
     # Make sure the AS path length is not ridiculously long
-        if (bgp_path.len > 64) then {
+        if (bgp_path.len > ASMaxPathLen) then {
             print "REJECTING: ",net.ip,"/",net.len," received from ",from,": AS path length is ridiculously long: ",bgp_path.len,"!";
             bgp_large_community.add((RSasn,filteredRoute,pathTooLong));
             return false;
