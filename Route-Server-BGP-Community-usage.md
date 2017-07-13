@@ -16,6 +16,8 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:3:ms → Do not announce to peers lower than ms||
 
 ### `RS:100-199:*` Path prepending
+|Range|Description|Notes|
+| :----- | :------: | :------: |
 |  RS:101:PEERAS → Prepend to PEERAS once||
 |  RS:102:PEERAS → Prepend to PEERAS twice||
 |  RS:103:PEERAS → Prepend to PEERAS three times||
@@ -25,11 +27,14 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:121:ms → Prepend once to peers lower than ms||
 |  RS:122:ms → Prepend twice to peers lower than ms||
 |  RS:123:ms → Prepend three times to peers lower than ms||
-|RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
+
+### `RS:200-899:*` Unassigned
+RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
 
 ### `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
+Free to use Action communities
 
-### `RS:1000-1999:` **Informational**
+## `RS:1000-1999:` **Informational**
 
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
