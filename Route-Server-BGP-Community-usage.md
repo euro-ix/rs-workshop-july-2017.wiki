@@ -62,7 +62,7 @@ Range of communities which can be set by the Route Server to give additional inf
 ## `RS:1100-1199:` Filtered reasons
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
 
-### 'RS:1101:*' Route was filtered on import
+### `RS:1101:*` Route was filtered on import
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |   RS:1101:1 |Prefix length too long||
