@@ -4,7 +4,7 @@ Action Codes:
 *:*:0 → To all
 *:*:PEERAS → Only to PEERAS
 ```
-* `RS:0-999:*` **Operational**
+### `RS:0-999:*` **Operational**
 
 Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
@@ -15,7 +15,7 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)||
 |  RS:2:ms → Do not announce to peers higher than ms||
 |  RS:3:ms → Do not announce to peers lower than ms||
-|  RS:100-199:* Path prepending||
+|RS:100-199:* Path prepending||
 |  RS:101:PEERAS → Prepend to PEERAS once||
 |  RS:102:PEERAS → Prepend to PEERAS twice||
 |  RS:103:PEERAS → Prepend to PEERAS three times||
@@ -25,7 +25,7 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:121:ms → Prepend once to peers lower than ms||
 |  RS:122:ms → Prepend twice to peers lower than ms||
 |  RS:123:ms → Prepend three times to peers lower than ms||
-|  RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
+|RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
 
 ### `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
 
@@ -44,7 +44,7 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:1001:6 |IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
 |  RS:1002:1-* |TRACER (RS #)|IXP assigned ID for route server instance|
 |  RS:1003:ms |measured RTT for advertising peer|IXP measured round trip time for peer in ms|
-|  RS:1100-1199:* |Filter reason|Prefix was filtered by RS policy. For filter debug purposes - peers may not see these communities except for example in looking glass/portal for route server.|
+|RS:1100-1199:* |Filter reason|Prefix was filtered by RS policy. For filter debug purposes - peers may not see these communities except for example in looking glass/portal for route server.|
 |   RS:1101:1 |Prefix length too long||
 |   RS:1101:2 |Prefix length too short||
 |   RS:1101:3 |Bogon Prefix||
@@ -55,18 +55,18 @@ Range of communities to advertise to route server in order to take some action w
 |   RS:1101:8 |next hop IP != peer IP||
 |   RS:1102:1 |Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |   RS:1102:2 |You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
-|  RS:1200-1299:* |Geolocation for advertising peer||
+|RS:1200-1299:* |Geolocation for advertising peer||
 |   RS:1201:<ISO COUNTRY CODE>||
 |   RS:1202:<PEERINGDB DATACENTER ID>||
 |   RS:1203:<REMOTE PEERING YES/NO>|0 1|
 |   RS:1204:<REGION CODE>| UN M.49 Region code - Considered but use case limited?|
-|  RS:1300-1399 Anycast||
+|RS:1300-1399 Anycast||
 |   RS:1301:1 Prefix is Anycast||
-|  RS:1400-1499 Traffic/Network type of peer||
+|RS:1400-1499 Traffic/Network type of peer||
 |   RS:1400:1 Traffic mostly inbound||
 |   RS:1400:2 Traffic mostly outbound||
 |   RS:1400:3 Traffic balanced||
-|  RS:1500-1599 BGP capabilities||
+|RS:1500-1599 BGP capabilities||
 |   RS:1500:* 4B ASN, Flowspec, addpath, ...||
 |   RS:1600-1699 Port speed||
 
