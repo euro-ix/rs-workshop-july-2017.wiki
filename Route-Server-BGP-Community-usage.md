@@ -1,4 +1,4 @@
-# Large Community Brainstorming
+# IXP Large Community Standard
 ```
 Action Codes:
 *:*:0 → To all
@@ -39,7 +39,7 @@ Free to use Action communities
 # `RS:1000-1999:` **Informational**
 Range of communities which can be set by the Route Server to give additional information to the advertised prefix (e.g. what the Route Server thinks the RPKI status is of this prefix is)
 
-## `RS:1000-1099:` 
+## `RS:1000-1099:`
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 | RS:1000:1 |RPKI VALID| RS checked prefix RPKI and is VALID|
