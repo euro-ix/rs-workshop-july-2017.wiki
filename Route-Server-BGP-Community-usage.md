@@ -4,10 +4,10 @@ Action Codes:
 *:*:0 → To all
 *:*:PEERAS → Only to PEERAS
 ```
-## `RS:0-999:*` **Operational**
+# `RS:0-999:*` **Operational**
 Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
-### `RS:0-99:*` Direct filtering
+## `RS:0-99:*` Direct filtering
 |Range|Description|Notes|
 | :----- | :------: | :------: |
 | RS:0:PEERAS → Do not advertise to PEERAS||
@@ -15,7 +15,7 @@ Range of communities to advertise to route server to take some kind of action wi
 | RS:2:ms → Do not announce to peers higher than ms||
 | RS:3:ms → Do not announce to peers lower than ms||
 
-### `RS:100-199:*` AS Path prepending
+## `RS:100-199:*` AS Path prepending
 |Range|Description|Notes|
 | :----- | :------: | :------: |
 | RS:101:PEERAS → Prepend to PEERAS once||
@@ -28,18 +28,18 @@ Range of communities to advertise to route server to take some kind of action wi
 | RS:122:ms → Prepend twice to peers lower than ms||
 | RS:123:ms → Prepend three times to peers lower than ms||
 
-### `RS:200-899:*` Unassigned
+## `RS:200-899:*` Unassigned
 |Range|Description|Notes|
 | :----- | :------: | :------: |
 | RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
 
-### `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
+## `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
 Free to use Action communities
 
-## `RS:1000-1999:` **Informational**
+# `RS:1000-1999:` **Informational**
 Range of communities which can be set by the Route Server to give additional information to the advertised prefix (e.g. what the Route Server thinks the RPKI status is of this prefix is)
 
-### `RS:1000-1099:` 
+## `RS:1000-1099:` 
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 | RS:1000:1 |RPKI VALID| RS checked prefix RPKI and is VALID|
@@ -54,9 +54,9 @@ Range of communities which can be set by the Route Server to give additional inf
 | RS:1002:1-* |TRACER (RS #)|IXP assigned ID for route server instance|
 | RS:1003:ms |measured RTT for advertising peer|IXP measured round trip time for peer in ms|
 
-### `RS:1100-1199:` Filtered reasons
+## `RS:1100-1199:` Filtered reasons
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
-#### 'RS:1101:*' Route was filtered on import
+### 'RS:1101:*' Route was filtered on import
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |   RS:1101:1 |Prefix length too long||
@@ -67,11 +67,11 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |   RS:1101:6 |AS path too short||
 |   RS:1101:7 |as-path.first != peeras||
 |   RS:1101:8 |next hop IP != peer IP||
-#### 'RS:1101:*' Route was filtered on export
+### 'RS:1101:*' Route was filtered on export
 |   RS:1102:1 |Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |   RS:1102:2 |You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
 
-### `RS:1200-1299:` Geolocation for advertising peer
+## `RS:1200-1299:` Geolocation for advertising peer
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |   RS:1201:<ISO COUNTRY CODE>||
@@ -79,12 +79,12 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |   RS:1203:<REMOTE PEERING YES/NO>|0 1|
 |   RS:1204:<REGION CODE>| UN M.49 Region code - Considered but use case limited?|
 
-### `RS:1300-1399:` Anycast
+## `RS:1300-1399:` Anycast
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |   RS:1301:1 Prefix is Anycast||
 
-### `RS:1400-1499:` Traffic/Network type of peer
+## `RS:1400-1499:` Traffic/Network type of peer
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |RS:1400-1499 Traffic/Network type of peer||
@@ -102,7 +102,7 @@ Prefixes which have these communities are not expected to be advertised to anyon
 | :--------------- | :---------------: | :------: |
 |   RS:1600-1699 Port speed||
 
-### `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
+## `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
 Free to use informational communities
 
 
