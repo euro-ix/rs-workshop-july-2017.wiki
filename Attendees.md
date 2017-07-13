@@ -10,3 +10,6 @@ Once you have booked your flight and hotel, please confirm your attendance here:
 8. Shu Sugimoto - JPANP
 9. Alexander IIin - MSK-IX
 10. Mikhail Grishin - MSK-IX
+11. Mike Hellers - LINX
+12. Mo Shivji - LINX
+13. Tim Preston - LINX
