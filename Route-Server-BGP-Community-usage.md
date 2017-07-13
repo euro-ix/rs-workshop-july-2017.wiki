@@ -1,3 +1,11 @@
+# Introduction
+This Euro-IX Large BGP Community standard list does not try to force IXPs to use all filters or option described below, that is entirely up to the IXPs themselves. However, when an IXP does provide a service to its peers in the form of Large BGP Communities we would appreciate it if this list was respected as this will make it much easier for us, the IXP community, but also for our peers to understand what information is trying to be conveyed. When you do not see any community for what you need, then please use the reserved IXP free ranges for speedy deployment, but it would also be wise to start discussing your new community in the EURO-IX mailing list, or at the EURO-IX forums so that we can assign more permanent number for all to use.  
+
+Currently the community ranges are divided into 2 distinct ranges, namely 0-999 are for action communities, and 1000-1999 are meant for informational communities.
+
+The first 32b part of the community should ALWAYS countain the routeserver's AS number.
+For example ECIX's Route Servers would all use `9033:*:*`
+ 
 `*:*:0` is seen as a wildcard unless stated otherwise.
 For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
 
