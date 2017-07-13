@@ -57,6 +57,8 @@ Range of communities which can be set by the Route Server to give additional inf
 ### `RS:1100-1199:` Filtered reasons
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
 #### 'RS:1101:*' Route was filtered on import
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |   RS:1101:1 |Prefix length too long||
 |   RS:1101:2 |Prefix length too short||
 |   RS:1101:3 |Bogon Prefix||
@@ -70,21 +72,43 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |   RS:1102:2 |You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
 
 ### `RS:1200-1299:` Geolocation for advertising peer
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |   RS:1201:<ISO COUNTRY CODE>||
 |   RS:1202:<PEERINGDB DATACENTER ID>||
 |   RS:1203:<REMOTE PEERING YES/NO>|0 1|
 |   RS:1204:<REGION CODE>| UN M.49 Region code - Considered but use case limited?|
-|RS:1300-1399 Anycast||
+
+### `RS:1300-1399:` Anycast
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |   RS:1301:1 Prefix is Anycast||
+
+### `RS:1400-1499:` Traffic/Network type of peer
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |RS:1400-1499 Traffic/Network type of peer||
 |   RS:1400:1 Traffic mostly inbound||
 |   RS:1400:2 Traffic mostly outbound||
 |   RS:1400:3 Traffic balanced||
+
 |RS:1500-1599 BGP capabilities||
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |   RS:1500:* 4B ASN, Flowspec, addpath, ...||
+
+|RS:1500-1599 Peer port information ||
+|Range|Description|Notes|
+| :--------------- | :---------------: | :------: |
 |   RS:1600-1699 Port speed||
 
 ### `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
+Free to use informational communities
+
+
+
+
+***
 
 ### Currently used communities
 | Action | RFC 1997 | RFC 4360 | RFC 8092 | Notes |
