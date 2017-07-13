@@ -1,15 +1,16 @@
 Once you have booked your flight and hotel, please confirm your attendance here:
 
-1. Bijal Sanghani
-2. Benedikt Rudolph (DE-CIX)
-3. Johannes Moos (DE-CIX)
-4. Will Hargrave - LONAP
-5. Rob Lister - LONAP
-6. Stefan Plug - ECIX
-7. Matthias - ECIX 
-8. Shu Sugimoto - JPANP
-9. Alexander IIin - MSK-IX
-10. Mikhail Grishin - MSK-IX
-11. Mike Hellers - LINX
-12. Mo Shivji - LINX
-13. Tim Preston - LINX
+1. Benedikt Rudolph - DE-CIX
+2. Johannes Moos - DE-CIX
+3. Stefan Plug - ECIX
+4. Matthias - ECIX 
+5. Shu Sugimoto - JPANP
+6. Mike Hellers - LINX
+7. Mo Shivji - LINX
+8. Tim Preston - LINX
+9. Will Hargrave - LONAP
+10. Rob Lister - LONAP
+11. Alexander IIin - MSK-IX
+12. Mikhail Grishin - MSK-IX
+13. Bijal Sanghani - Euro-IX
+14. Richard Yule - Euro-IX
