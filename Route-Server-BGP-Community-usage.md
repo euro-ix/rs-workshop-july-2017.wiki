@@ -1,28 +1,3 @@
-| Action | RFC 1997 | RFC 4360 | RFC 8092 | Notes |
-| :----- | :------: | :------: | :------: | :-----:
-| Advertise to all (obsolete?)| RSAS:RSAS | rt:RSAS:RSAS | RSAS:1:0
-| Do not advertise to PEERAS | 0:PEERAS | rt:0:PEERAS | RSAS:0:PEERAS
-| Advertise to PEERAS | RSAS:PEERAS | rt:RSAS:PEERAS | RSAS:1:PEERAS
-| Do not advertise to any peer | 0:RSAS | rt:0:RSAS | RSAS:0:0
-| Well-known NO-EXPORT | 65535:65281 | / | / | RFC7947 2.2: pass through
-| Well-known NO-ADVERTISE | 65535:65282 | / | / | RFC7947 2.2: pass through
-| BLACKHOLE | 65535:666
-| | | |
-| Prepend once (to all) | 65001:0
-| Prepend twice (to all) | 65002:0
-| Prepend three times (to all) | 65003:0
-| Prepend to PEERAS once | 65001:PEERAS
-| Prepend to PEERAS twice | 65002:PEERAS
-| Prepend to PEERAS three times | 65003:PEERAS
-| Do not send to peers with RTT higher than ms | 65020:RTT
-| Prepend once to peers with RTT higher than ms | 65021:RTT
-| Prepend twice to peers with RTT higher than ms | 65022:RTT
-| Prepend three times to peers with RTT higher than ms | 65023:RTT
-| Do not send to peers with RTT lower than ms | 65030:RTT
-| Prepend once to peers with RTT lower than ms | 65031:RTT
-| Prepend twice to peers with RTT lower than ms | 65032:RTT
-| Prepend three times to peers with RTT lower than ms | 65033:RTT
- 
 # Large Community Brainstorming
 ```
 Action Codes:
@@ -97,3 +72,28 @@ Range of communities to advertise to route server in order to take some action w
 
 ### `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
 
+### Currently used communities
+| Action | RFC 1997 | RFC 4360 | RFC 8092 | Notes |
+| :----- | :------: | :------: | :------: | :-----:
+| Advertise to all (obsolete?)| RSAS:RSAS | rt:RSAS:RSAS | RSAS:1:0
+| Do not advertise to PEERAS | 0:PEERAS | rt:0:PEERAS | RSAS:0:PEERAS
+| Advertise to PEERAS | RSAS:PEERAS | rt:RSAS:PEERAS | RSAS:1:PEERAS
+| Do not advertise to any peer | 0:RSAS | rt:0:RSAS | RSAS:0:0
+| Well-known NO-EXPORT | 65535:65281 | / | / | RFC7947 2.2: pass through
+| Well-known NO-ADVERTISE | 65535:65282 | / | / | RFC7947 2.2: pass through
+| BLACKHOLE | 65535:666
+| | | |
+| Prepend once (to all) | 65001:0
+| Prepend twice (to all) | 65002:0
+| Prepend three times (to all) | 65003:0
+| Prepend to PEERAS once | 65001:PEERAS
+| Prepend to PEERAS twice | 65002:PEERAS
+| Prepend to PEERAS three times | 65003:PEERAS
+| Do not send to peers with RTT higher than ms | 65020:RTT
+| Prepend once to peers with RTT higher than ms | 65021:RTT
+| Prepend twice to peers with RTT higher than ms | 65022:RTT
+| Prepend three times to peers with RTT higher than ms | 65023:RTT
+| Do not send to peers with RTT lower than ms | 65030:RTT
+| Prepend once to peers with RTT lower than ms | 65031:RTT
+| Prepend twice to peers with RTT lower than ms | 65032:RTT
+| Prepend three times to peers with RTT lower than ms | 65033:RTT
