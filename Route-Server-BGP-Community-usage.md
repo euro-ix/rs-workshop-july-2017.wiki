@@ -14,7 +14,8 @@ Range of communities to advertise to route server in order to take some action w
 |  RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)||
 |  RS:2:ms → Do not announce to peers higher than ms||
 |  RS:3:ms → Do not announce to peers lower than ms||
-|RS:100-199:* Path prepending||
+
+### `RS:100-199:*` Path prepending
 |  RS:101:PEERAS → Prepend to PEERAS once||
 |  RS:102:PEERAS → Prepend to PEERAS twice||
 |  RS:103:PEERAS → Prepend to PEERAS three times||
