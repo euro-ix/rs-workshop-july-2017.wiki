@@ -56,7 +56,7 @@ RS Bird and GoBGP features comparison: https://github.com/euro-ix/rs-workshop-ju
 
 ## Discuss moving bgperf under the umbrella of EURO-IX
 
-## Standardization of IXP BGP Route Server Community usage
+## Route Server BGP Community usage
 
 Come up with a good and useful suggestion for classic, extended and large communities at IXP BGP Route Servers. 
 No one else then ECIX using large community yet.
