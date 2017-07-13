@@ -13,16 +13,16 @@ For example, `9033:0:0` means do not send my route to any peer, while `9033:0:42
 Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
 ## `RS:0-99:*` Direct filtering
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:0:PEERAS|Do not advertise to PEERAS||
 |RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0|
 |RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|
 |RS:3:ms|Do not announce to peers lower than ms||
 
 ## `RS:100-199:*` AS Path prepending
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:101:PEERAS|Prepend to PEERAS once|
 |RS:102:PEERAS|Prepend to PEERAS twice|
 |RS:103:PEERAS|Prepend to PEERAS three times|
@@ -34,8 +34,8 @@ Range of communities to advertise to route server to take some kind of action wi
 |RS:123:ms|Prepend three times to peers lower than ms|
 
 ## `RS:200-899:*` Unassigned
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:666:*|RESERVED RFC 7999 BLACKHOLE Community||
 
 ## `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
@@ -45,8 +45,8 @@ Free to use Action communities
 Range of communities which can be set by the Route Server to give additional information to the advertised prefix (e.g. what the Route Server thinks the RPKI status is of this prefix is)
 
 ## `RS:1000-1099:`
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 | RS:1000:1|RPKI VALID|RS checked prefix RPKI and is VALID|
 | RS:1000:2|RPKI UNKNOWN|RS checked prefix and is UNKNOWN|
 | RS:1000:3-*|RPKI INVALID BECAUSE OF $REASON||
@@ -63,8 +63,8 @@ Range of communities which can be set by the Route Server to give additional inf
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
 
 ### `RS:1101:*` Route was filtered on import
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1101:1|Prefix length too long||
 |RS:1101:2|Prefix length too short||
 |RS:1101:3|Bogon Prefix||
@@ -75,39 +75,39 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1101:8|next hop IP != peer IP||
 
 ### `RS:1101:*` Route was filtered on export
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1102:1|Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |RS:1102:2|You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
 
 ## `RS:1200-1299:` Geolocation for advertising peer
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1201:<ISO COUNTRY CODE>||
 |RS:1202:<PEERINGDB DATACENTER ID>||
 |RS:1203:<REMOTE PEERING YES/NO>|0 1|
 |RS:1204:<REGION CODE>|UN M.49 Region code|Considered but use case limited?|
 
 ## `RS:1300-1399:` Anycast
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1301:1|Prefix is Anycast||
 
 ## `RS:1400-1499:` Traffic/Network type of peer
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1400:1|Traffic mostly inbound||
 |RS:1400:2|Traffic mostly outbound||
 |RS:1400:3|Traffic balanced||
 
-## `RS:1500-1599` BGP capabilities||
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+## `RS:1500-1599` BGP capabilities
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1500:*|4B ASN, Flowspec, addpath, ...||
 
 ## `RS:1500-1599` Peer port information
-|Range|Description|Notes|
-|:---:|:---------:|:---:|
+| Range |   Description   |    Notes    |
+|:-----:|:---------------:|:-----------:|
 |RS:1600-1699|Port speed||
 
 ## `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
