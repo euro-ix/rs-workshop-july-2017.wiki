@@ -10,46 +10,53 @@ Range of communities to advertise to route server to take some kind of action wi
 ### `RS:0-99:*` Direct filtering
 |Range|Description|Notes|
 | :----- | :------: | :------: |
-|  RS:0:PEERAS → Do not advertise to PEERAS||
-|  RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)||
-|  RS:2:ms → Do not announce to peers higher than ms||
-|  RS:3:ms → Do not announce to peers lower than ms||
+| RS:0:PEERAS → Do not advertise to PEERAS||
+| RS:1:PEERAS → Advertise to PEERAS (Only useful in combination with RS:1:0)||
+| RS:2:ms → Do not announce to peers higher than ms||
+| RS:3:ms → Do not announce to peers lower than ms||
 
-### `RS:100-199:*` Path prepending
+### `RS:100-199:*` AS Path prepending
 |Range|Description|Notes|
 | :----- | :------: | :------: |
-|  RS:101:PEERAS → Prepend to PEERAS once||
-|  RS:102:PEERAS → Prepend to PEERAS twice||
-|  RS:103:PEERAS → Prepend to PEERAS three times||
-|  RS:111:ms → Prepend once to peers higher than ms||
-|  RS:112:ms → Prepend twice to peers higher than ms||
-|  RS:113:ms → Prepend three times to peers higher than ms||
-|  RS:121:ms → Prepend once to peers lower than ms||
-|  RS:122:ms → Prepend twice to peers lower than ms||
-|  RS:123:ms → Prepend three times to peers lower than ms||
+| RS:101:PEERAS → Prepend to PEERAS once||
+| RS:102:PEERAS → Prepend to PEERAS twice||
+| RS:103:PEERAS → Prepend to PEERAS three times||
+| RS:111:ms → Prepend once to peers higher than ms||
+| RS:112:ms → Prepend twice to peers higher than ms||
+| RS:113:ms → Prepend three times to peers higher than ms||
+| RS:121:ms → Prepend once to peers lower than ms||
+| RS:122:ms → Prepend twice to peers lower than ms||
+| RS:123:ms → Prepend three times to peers lower than ms||
 
 ### `RS:200-899:*` Unassigned
-RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
+|Range|Description|Notes|
+| :----- | :------: | :------: |
+| RS:666:* → RESERVED RFC 7999|BLACKHOLE Community|
 
 ### `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
 Free to use Action communities
 
 ## `RS:1000-1999:` **Informational**
+Range of communities which can be set by the Route Server to give additional information to the advertised prefix (e.g. what the Route Server thinks the RPKI status is of this prefix is)
 
+### `RS:1000-1099:` 
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
-|  RS:1000:1 |RPKI VALID| RS checked prefix RPKI and is VALID|
-|  RS:1000:2 |RPKI UNKNOWN| RS checked prefix and is UNKNOWN|
-|  RS:1000:3-* |RPKI INVALID BECAUSE OF $REASON||
-|  RS:1001:1 |IRRDB VALID|Prefix exists in IRRDB|
-|  RS:1001:2 |IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
-|  RS:1001:3 |MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|
-|  RS:1001:4 |IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|
-|  RS:1001:5 |IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET *|
-|  RS:1001:6 |IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
-|  RS:1002:1-* |TRACER (RS #)|IXP assigned ID for route server instance|
-|  RS:1003:ms |measured RTT for advertising peer|IXP measured round trip time for peer in ms|
-|RS:1100-1199:* |Filter reason|Prefix was filtered by RS policy. For filter debug purposes - peers may not see these communities except for example in looking glass/portal for route server.|
+| RS:1000:1 |RPKI VALID| RS checked prefix RPKI and is VALID|
+| RS:1000:2 |RPKI UNKNOWN| RS checked prefix and is UNKNOWN|
+| RS:1000:3-* |RPKI INVALID BECAUSE OF $REASON||
+| RS:1001:1 |IRRDB VALID|Prefix exists in IRRDB|
+| RS:1001:2 |IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
+| RS:1001:3 |MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|
+| RS:1001:4 |IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|
+| RS:1001:5 |IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET *|
+| RS:1001:6 |IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
+| RS:1002:1-* |TRACER (RS #)|IXP assigned ID for route server instance|
+| RS:1003:ms |measured RTT for advertising peer|IXP measured round trip time for peer in ms|
+
+### `RS:1100-1199:` Filtered reasons
+Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
+#### 'RS:1101:*' Route was filtered on import
 |   RS:1101:1 |Prefix length too long||
 |   RS:1101:2 |Prefix length too short||
 |   RS:1101:3 |Bogon Prefix||
@@ -58,9 +65,11 @@ Free to use Action communities
 |   RS:1101:6 |AS path too short||
 |   RS:1101:7 |as-path.first != peeras||
 |   RS:1101:8 |next hop IP != peer IP||
+#### 'RS:1101:*' Route was filtered on export
 |   RS:1102:1 |Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |   RS:1102:2 |You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
-|RS:1200-1299:* |Geolocation for advertising peer||
+
+### `RS:1200-1299:` Geolocation for advertising peer
 |   RS:1201:<ISO COUNTRY CODE>||
 |   RS:1202:<PEERINGDB DATACENTER ID>||
 |   RS:1203:<REMOTE PEERING YES/NO>|0 1|
