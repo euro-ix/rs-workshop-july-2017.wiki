@@ -5,7 +5,7 @@ Action Codes:
 *:*:PEERAS → Only to PEERAS
 ```
 ## `RS:0-999:*` **Operational**
-Range of communities to advertise to route server in order to take some action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
+Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
 ### `RS:0-99:*` Direct filtering
 |Range|Description|Notes|
