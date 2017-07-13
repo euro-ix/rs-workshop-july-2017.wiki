@@ -3,7 +3,7 @@ This Euro-IX Large BGP Community standard list does not try to force IXPs to use
 
 Currently the community ranges are divided into 2 distinct ranges, namely 0-999 are for action communities, and 1000-1999 are meant for informational communities.
 
-The first 32b part of the community should ALWAYS countain the routeserver's AS number.
+The first 32b part of the community should ALWAYS contain the Route Server's AS number.
 For example ECIX's Route Servers would all use `9033:*:*`
  
 `*:*:0` is seen as a wildcard unless stated otherwise.
@@ -61,6 +61,7 @@ Range of communities which can be set by the Route Server to give additional inf
 
 ## `RS:1100-1199:` Filtered reasons
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
+
 ### 'RS:1101:*' Route was filtered on import
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
@@ -92,51 +93,20 @@ Prefixes which have these communities are not expected to be advertised to anyon
 ## `RS:1400-1499:` Traffic/Network type of peer
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
-|RS:1400-1499 Traffic/Network type of peer||
-|   RS:1400:1 Traffic mostly inbound||
-|   RS:1400:2 Traffic mostly outbound||
-|   RS:1400:3 Traffic balanced||
+| RS:1400-1499 Traffic/Network type of peer||
+| RS:1400:1 Traffic mostly inbound||
+| RS:1400:2 Traffic mostly outbound||
+| RS:1400:3 Traffic balanced||
 
-|RS:1500-1599 BGP capabilities||
+## `RS:1500-1599` BGP capabilities||
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
 |   RS:1500:* 4B ASN, Flowspec, addpath, ...||
 
-|RS:1500-1599 Peer port information ||
+## `RS:1500-1599` Peer port information ||
 |Range|Description|Notes|
 | :--------------- | :---------------: | :------: |
-|   RS:1600-1699 Port speed||
+| RS:1600-1699 Port speed||
 
 ## `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
 Free to use informational communities
-
-
-
-
-***
-
-### Currently used communities
-| Action | RFC 1997 | RFC 4360 | RFC 8092 | Notes |
-| :----- | :------: | :------: | :------: | :-----:
-| Advertise to all (obsolete?)| RSAS:RSAS | rt:RSAS:RSAS | RSAS:1:0
-| Do not advertise to PEERAS | 0:PEERAS | rt:0:PEERAS | RSAS:0:PEERAS
-| Advertise to PEERAS | RSAS:PEERAS | rt:RSAS:PEERAS | RSAS:1:PEERAS
-| Do not advertise to any peer | 0:RSAS | rt:0:RSAS | RSAS:0:0
-| Well-known NO-EXPORT | 65535:65281 | / | / | RFC7947 2.2: pass through
-| Well-known NO-ADVERTISE | 65535:65282 | / | / | RFC7947 2.2: pass through
-| BLACKHOLE | 65535:666
-| | | |
-| Prepend once (to all) | 65001:0
-| Prepend twice (to all) | 65002:0
-| Prepend three times (to all) | 65003:0
-| Prepend to PEERAS once | 65001:PEERAS
-| Prepend to PEERAS twice | 65002:PEERAS
-| Prepend to PEERAS three times | 65003:PEERAS
-| Do not send to peers with RTT higher than ms | 65020:RTT
-| Prepend once to peers with RTT higher than ms | 65021:RTT
-| Prepend twice to peers with RTT higher than ms | 65022:RTT
-| Prepend three times to peers with RTT higher than ms | 65023:RTT
-| Do not send to peers with RTT lower than ms | 65030:RTT
-| Prepend once to peers with RTT lower than ms | 65031:RTT
-| Prepend twice to peers with RTT lower than ms | 65032:RTT
-| Prepend three times to peers with RTT lower than ms | 65033:RTT
