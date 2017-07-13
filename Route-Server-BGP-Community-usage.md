@@ -1,9 +1,8 @@
-# IXP Large Community Standard
 ```
-Action Codes:
-*:*:0 → To all
-*:*:PEERAS → Only to PEERAS
-```
+
+`*:*:0` is seen as a wildcard unless stated otherwise.
+For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
+
 # `RS:0-999:*` **Operational**
 Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
