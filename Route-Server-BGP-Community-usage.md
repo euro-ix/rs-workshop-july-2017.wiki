@@ -13,12 +13,12 @@ For example, `9033:0:0` means do not send my route to any peer, while `9033:0:42
 Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
 ## `RS:0-99:*` Direct filtering
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:0:PEERAS|Do not advertise to PEERAS||
+| Range |   Description   |    Notes    |   Priority   |
+|:-----:|:---------------:|:-----------:|:-----------:|
+|RS:0:PEERAS|Do not advertise to PEERAS||0 (highest)|
 |RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0|
 |RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|
-|RS:3:ms|Do not announce to peers lower than ms||
+|~~RS:3:ms~~|~~Do not announce to peers lower than ms~~||
 
 ## `RS:100-199:*` AS Path prepending
 | Range |   Description   |    Notes    |
