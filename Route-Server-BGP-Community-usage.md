@@ -6,6 +6,8 @@ Alternative implementations could use boundaries defined by multiples of binary 
 
 The first 32b part of the community should ALWAYS contain the Route Server's AS number.
 For example ECIX's Route Servers would all use `9033:*:*`
+
+*Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration.
  
 `*:*:0` is seen as a wildcard unless stated otherwise.
 For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
