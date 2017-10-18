@@ -8,6 +8,7 @@ The first 32b part of the community should ALWAYS contain the Route Server's AS 
 For example ECIX's Route Servers would all use `9033:*:*`
 
 *Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration.
+*Stripping Communities:* There needs to be a community to control whether control communities are forwarded to other peers or not.
  
 `*:*:0` is seen as a wildcard unless stated otherwise.
 For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
@@ -18,7 +19,7 @@ Range of communities to advertise to route server to take some kind of action wi
 ## `RS:0-99:*` Direct filtering
 | Range |   Description   |    Notes    |  Strip on export  |   Priority   |
 |:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
-|RS:0:PEERAS|Do not advertise to PEERAS|||0 (highest)|
+|RS:0:PEERAS|Do not advertise to PEERAS||yes|0 (highest)|
 |RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0||
 |RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|
 |~~RS:3:ms~~|~~Do not announce to peers lower than ms~~||
