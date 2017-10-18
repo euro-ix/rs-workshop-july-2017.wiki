@@ -7,10 +7,10 @@ Alternative implementations could use boundaries defined by multiples of binary 
 The first 32b part of the community should ALWAYS contain the Route Server's AS number.
 For example ECIX's Route Servers would all use `9033:*:*`
 
-*Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration.  
-*Stripping Communities:* There needs to be a community to control whether control communities are forwarded to other peers or not. Stripping is good, because it takes of load and memory at the peering router.
-Not stripping is good for debugging purposes.  
-There is three values: "strip recommended", "strip yes", "strip no".
+*Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration. Where 0 is the highest priority.
+For example a no export community has a prio of 0 and a export is also on there with prio 1, then the no export will have presdence.
+
+There is three values in regards to stripping the community before export: "strip recommended", "strip yes", "strip no".
  
 `*:*:0` is seen as a wildcard unless stated otherwise.
 For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
@@ -24,7 +24,6 @@ Range of communities to advertise to route server to take some kind of action wi
 |RS:0:PEERAS|Do not advertise to PEERAS||yes|0 (highest)|
 |RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0||
 |RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|
-|~~RS:3:ms~~|~~Do not announce to peers lower than ms~~||
 
 ## `RS:100-199:*` AS Path prepending
 | Range |   Description   |    Notes    |
@@ -35,14 +34,8 @@ Range of communities to advertise to route server to take some kind of action wi
 |RS:111:ms|Prepend once to peers higher than ms|
 |RS:112:ms|Prepend twice to peers higher than ms|
 |RS:113:ms|Prepend three times to peers higher than ms|
-|RS:121:ms|Prepend once to peers lower than ms|
-|RS:122:ms|Prepend twice to peers lower than ms|
-|RS:123:ms|Prepend three times to peers lower than ms|
 
 ## `RS:200-899:*` Unassigned
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:666:*|RESERVED RFC 7999 BLACKHOLE Community||
 
 ## `RS:900-999:*` **IXP Specific**  - Range for IXP Specific RS communities
 Free to use Action communities
@@ -96,37 +89,6 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1102:2|You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
 |RS:1102:3|maximum number of BGP communities exceeded|
 
-______________________________________________________________
-*To be discussed at the next meeting. DE-CIX prepares a draft.*
-## `RS:1200-1299:` Geolocation for advertising peer
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:1201:$ISO COUNTRY CODE|ISO 3166-1 country code|
-|RS:1202:$PEERINGDB_DATACENTER_ID||
-|RS:1203:$REMOTE_PEERING YES/NO|0 1|
-|RS:1204:$REGION_CODE>|UN M.49 Region code|Considered but use case limited?|
-
-## `RS:1300-1399:` Anycast
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:1301:1|Prefix is Anycast||
-
-## `RS:1400-1499:` Traffic/Network type of peer
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:1400:1|Traffic mostly inbound||
-|RS:1400:2|Traffic mostly outbound||
-|RS:1400:3|Traffic balanced||
-
-## `RS:1500-1599` BGP capabilities
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:1500:*|4B ASN, Flowspec, addpath, ...||
-
-## `RS:1500-1599` Peer port information
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:1600-1699|Port speed||
 ______________________________________________________________
 
 ## `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
