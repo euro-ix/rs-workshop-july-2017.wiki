@@ -21,9 +21,9 @@ Range of communities to advertise to route server to take some kind of action wi
 ## `RS:0-99:*` Direct filtering
 | Range |   Description   |    Notes    |  Strip on export  |   Priority   |
 |:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
-|RS:0:PEERAS|Do not advertise to PEERAS||recoomended|0 (highest)|
-|RS:1:PEERAS|Advertise to PEERAS|Reccomended|Only useful in combination with RS:1:0||
-|RS:2:ms|Do not announce to peers higher than ms|recommended|ms = Latency of peer in ms|
+|RS:0:PEERAS|Do not advertise to PEERAS||recommended|0 (highest)|
+|RS:1:PEERAS|Advertise to PEERAS||recommended|Only useful in combination with RS:1:0| 1
+|RS:2:ms|Do not announce to peers higher than ms||recommended|ms = Latency of peer in ms| 1
 
 ## `RS:100-199:*` AS Path prepending
 | Range |   Description   |    Notes    |
