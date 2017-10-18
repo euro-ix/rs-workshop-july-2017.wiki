@@ -2,6 +2,7 @@
 This Euro-IX Large BGP Community standard list does not try to force IXPs to use all filters or options described below, that is entirely up to the IXPs themselves. However, we do ask that when an IXP does provide a service to its peers in the form of Large BGP Communities we would appreciate it if this list was respected as this will make it much easier for us, the IXP community, but also for our peers to understand what information is trying to be conveyed. When you do not see any community for what you need, then please use the reserved IXP free ranges for speedy deployment, but it would also be wise to start discussing your new community in the EURO-IX mailing list, or at the EURO-IX forums so that we can assign more permanent number for all to use.  
 
 Currently the community ranges are divided into 2 distinct ranges, namely 0-999 are for action communities, and 1000-1999 are meant for informational communities.
+Alternative implementations could use boundaries defined by multiples of binary prefixes.
 
 The first 32b part of the community should ALWAYS contain the Route Server's AS number.
 For example ECIX's Route Servers would all use `9033:*:*`
@@ -13,10 +14,10 @@ For example, `9033:0:0` means do not send my route to any peer, while `9033:0:42
 Range of communities to advertise to route server to take some kind of action with the announced prefixes to peers. (e.g. suppress prefixes to a particular peer in some way.)
 
 ## `RS:0-99:*` Direct filtering
-| Range |   Description   |    Notes    |   Priority   |
-|:-----:|:---------------:|:-----------:|:-----------:|
-|RS:0:PEERAS|Do not advertise to PEERAS||0 (highest)|
-|RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0|
+| Range |   Description   |    Notes    |  Strip on export  |   Priority   |
+|:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
+|RS:0:PEERAS|Do not advertise to PEERAS|||0 (highest)|
+|RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0||
 |RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|
 |~~RS:3:ms~~|~~Do not announce to peers lower than ms~~||
 
