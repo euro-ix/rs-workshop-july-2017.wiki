@@ -66,8 +66,9 @@ Range of communities which can be set by the Route Server to give additional inf
 | RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|strip no|
 | RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|strip yes|
 | RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |strip yes|
-|RS:1005:0| AS Object, Route Object and Organization *NOT* from the same region.| meant as a transitioning mechanism until full RPKI deployment |strip yes|
-|RS:1005:1| AS Object, Route Object and Organization from within the same region.| meant as a transitioning mechanism until full RPKI deployment (match)|strip yes|
+|RS:1005:1| AS Object, Route Object and Organization *NOT* from the same region.| meant as a transitioning mechanism until full RPKI deployment |strip yes|
+|RS:1005:2| AS Object, Route Object and Organization from within the same region.| meant as a transitioning mechanism until full RPKI deployment (match)|strip yes|
+|RS:1005:3| AS Object, Route Object and Organization from within the same region *Not checked*| meant as a transitioning mechanism until full RPKI deployment (match)|strip yes|
 
 
 ## `RS:1100-1199:` Filtered reasons
