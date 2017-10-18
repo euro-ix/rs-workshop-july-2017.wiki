@@ -85,20 +85,23 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1101:6|AS path too short||
 |RS:1101:7|as-path.first != peeras||
 |RS:1101:8|next hop IP != peer IP||
+|RS:1101:9|transit-free ASN in AS-Path||
+|RS:1101:10|maximum number of BGP communities exceeded||
 
-### `RS:1101:*` Route was filtered on export
+### `RS:1102:*` Route was filtered on export
 | Range |   Description   |    Notes    |
 |:-----:|:---------------:|:-----------:|
 |RS:1102:1|Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |RS:1102:2|You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
+|RS:1103
 
 ## `RS:1200-1299:` Geolocation for advertising peer
 | Range |   Description   |    Notes    |
 |:-----:|:---------------:|:-----------:|
-|RS:1201:<ISO COUNTRY CODE>||
-|RS:1202:<PEERINGDB DATACENTER ID>||
-|RS:1203:<REMOTE PEERING YES/NO>|0 1|
-|RS:1204:<REGION CODE>|UN M.49 Region code|Considered but use case limited?|
+|RS:1201:$ISO COUNTRY CODE|ISO 3166-1 country code|
+|RS:1202:$PEERINGDB_DATACENTER_ID||
+|RS:1203:$REMOTE_PEERING YES/NO|0 1|
+|RS:1204:$REGION_CODE>|UN M.49 Region code|Considered but use case limited?|
 
 ## `RS:1300-1399:` Anycast
 | Range |   Description   |    Notes    |
