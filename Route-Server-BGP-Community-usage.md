@@ -7,8 +7,10 @@ Alternative implementations could use boundaries defined by multiples of binary 
 The first 32b part of the community should ALWAYS contain the Route Server's AS number.
 For example ECIX's Route Servers would all use `9033:*:*`
 
-*Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration.
-*Stripping Communities:* There needs to be a community to control whether control communities are forwarded to other peers or not.
+*Priorities:* regarding the priority an integer determines the evaluation order in the route server configuration.  
+*Stripping Communities:* There needs to be a community to control whether control communities are forwarded to other peers or not. Stripping is good, because it takes of load and memory at the peering router.
+Not stripping is good for debugging purposes.  
+There is three values: "strip recommended", "strip yes", "strip no".
  
 `*:*:0` is seen as a wildcard unless stated otherwise.
 For example, `9033:0:0` means do not send my route to any peer, while `9033:0:4200000000` only means do not send this prefix to AS 4200000000.
