@@ -22,18 +22,18 @@ Range of communities to advertise to route server to take some kind of action wi
 | Range |   Description   |    Notes    |  Strip on export  |   Priority   |
 |:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
 |RS:0:PEERAS|Do not advertise to PEERAS||recommended|0 (highest)|
-|RS:1:PEERAS|Advertise to PEERAS||recommended|Only useful in combination with RS:1:0| 1
-|RS:2:ms|Do not announce to peers higher than ms||recommended|ms = Latency of peer in ms| 1
+|RS:1:PEERAS|Advertise to PEERAS|Only useful in combination with RS:1:0|recommended|| 1
+|RS:2:ms|Do not announce to peers higher than ms|ms = Latency of peer in ms|recommended|| 1
 
 ## `RS:100-199:*` AS Path prepending
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-|RS:101:PEERAS|Prepend to PEERAS once|
-|RS:102:PEERAS|Prepend to PEERAS twice|
-|RS:103:PEERAS|Prepend to PEERAS three times|
-|RS:111:ms|Prepend once to peers higher than ms|
-|RS:112:ms|Prepend twice to peers higher than ms|
-|RS:113:ms|Prepend three times to peers higher than ms|
+| Range |   Description   |    Notes    |  Strip on export  |   Priority   |
+|:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
+|RS:101:PEERAS|Prepend to PEERAS once|||
+|RS:102:PEERAS|Prepend to PEERAS twice|||
+|RS:103:PEERAS|Prepend to PEERAS three times|||
+|RS:111:ms|Prepend once to peers higher than ms|||
+|RS:112:ms|Prepend twice to peers higher than ms|||
+|RS:113:ms|Prepend three times to peers higher than ms|||
 
 ## `RS:200-899:*` Unassigned
 
