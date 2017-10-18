@@ -55,17 +55,17 @@ Range of communities which can be set by the Route Server to give additional inf
 |:-----:|:---------------:|:-----------:|:-----------------:|
 | RS:1000:1|RPKI VALID|RS checked prefix RPKI and is VALID|strip yes|
 | RS:1000:2|RPKI UNKNOWN|RS checked prefix and is UNKNOWN|strip yes|
-| RS:1000:3|RPKI NOT CHECKED||t.b.d|
-| RS:1000:4-*|RPKI INVALID because of $REASON||
-| RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|
-| RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
-| RS:1001:3|MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|
-| RS:1001:4|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|
-| RS:1001:5|IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET *|
-| RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
-| RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|
-| RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|
-| RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |
+| RS:1000:3|RPKI NOT CHECKED||strip yes|
+| RS:1000:4-*|RPKI INVALID because of $REASON||strip yes|
+| RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|strip yes|
+| RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|strip yes|
+| RS:1001:3|MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|strip yes|
+| RS:1001:4|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|strip yes|
+| RS:1001:5|IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET *|strip yes|
+| RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|strip yes|
+| RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|strip no|
+| RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|strip yes|
+| RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |strip yes|
 
 
 ## `RS:1100-1199:` Filtered reasons
