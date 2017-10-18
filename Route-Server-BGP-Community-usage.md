@@ -51,11 +51,11 @@ Free to use Action communities
 Range of communities which can be set by the Route Server to give additional information to the advertised prefix (e.g. what the Route Server thinks the RPKI status is of this prefix is)
 
 ## `RS:1000-1099:`
-| Range |   Description   |    Notes    |
-|:-----:|:---------------:|:-----------:|
-| RS:1000:1|RPKI VALID|RS checked prefix RPKI and is VALID|
-| RS:1000:2|RPKI UNKNOWN|RS checked prefix and is UNKNOWN|
-| RS:1000:3|RPKI NOT CHECKED||
+| Range |   Description   |    Notes    |  Strip on import  |
+|:-----:|:---------------:|:-----------:|:-----------------:|
+| RS:1000:1|RPKI VALID|RS checked prefix RPKI and is VALID|strip yes|
+| RS:1000:2|RPKI UNKNOWN|RS checked prefix and is UNKNOWN|strip yes|
+| RS:1000:3|RPKI NOT CHECKED||t.b.d|
 | RS:1000:4-*|RPKI INVALID because of $REASON||
 | RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|
 | RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
