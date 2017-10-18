@@ -55,7 +55,8 @@ Range of communities which can be set by the Route Server to give additional inf
 |:-----:|:---------------:|:-----------:|
 | RS:1000:1|RPKI VALID|RS checked prefix RPKI and is VALID|
 | RS:1000:2|RPKI UNKNOWN|RS checked prefix and is UNKNOWN|
-| RS:1000:3-*|RPKI INVALID BECAUSE OF $REASON||
+| RS:1000:3|RPKI NOT CHECKED||
+| RS:1000:4-*|RPKI INVALID because of $REASON||
 | RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|
 | RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|
 | RS:1001:3|MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|
@@ -64,6 +65,7 @@ Range of communities which can be set by the Route Server to give additional inf
 | RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
 | RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|
 | RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|
+
 
 ## `RS:1100-1199:` Filtered reasons
 Prefixes which have these communities are not expected to be advertised to anyone by the route server, the route server has filtered them. It may still be useful to tag a route which is filtered so that you can see why a route was filtered. for example in BIRD you can still show the filtered routes with `show route filtered all`.
