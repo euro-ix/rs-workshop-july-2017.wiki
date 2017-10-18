@@ -65,6 +65,7 @@ Range of communities which can be set by the Route Server to give additional inf
 | RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|
 | RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|
 | RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|
+| RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |
 
 
 ## `RS:1100-1199:` Filtered reasons
