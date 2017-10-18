@@ -86,15 +86,18 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1101:7|as-path.first != peeras||
 |RS:1101:8|next hop IP != peer IP||
 |RS:1101:9|transit-free ASN in AS-Path||
-|RS:1101:10|maximum number of BGP communities exceeded||
+|RS:1101:10|||
+|RS:?|ToDo add reasons from other filtering|
 
 ### `RS:1102:*` Route was filtered on export
 | Range |   Description   |    Notes    |
 |:-----:|:---------------:|:-----------:|
 |RS:1102:1|Advertising peer declines prefix|Advertising peer does not want you to receive prefix|
 |RS:1102:2|You declined prefix from advertising peer|You do not want to receive prefix from advertising peer|
-|RS:1103
+|RS:1102:3|maximum number of BGP communities exceeded|
 
+______________________________________________________________
+*To be discussed at the next meeting. DE-CIX prepares a draft.*
 ## `RS:1200-1299:` Geolocation for advertising peer
 | Range |   Description   |    Notes    |
 |:-----:|:---------------:|:-----------:|
@@ -124,6 +127,7 @@ Prefixes which have these communities are not expected to be advertised to anyon
 | Range |   Description   |    Notes    |
 |:-----:|:---------------:|:-----------:|
 |RS:1600-1699|Port speed||
+______________________________________________________________
 
 ## `RS:1900-1999:*` **IXP Specific**  - Range for IXP Specific RS informational communities
 Free to use informational communities
