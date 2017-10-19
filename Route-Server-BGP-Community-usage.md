@@ -2,8 +2,8 @@
 This Euro-IX Large BGP Community standard list does not try to force IXPs to use all filters or options described below, that is entirely up to the IXPs themselves. However, we do ask that when an IXP does provide a service to its peers in the form of Large BGP Communities we would appreciate it if this list was respected as this will make it much easier for us, the IXP community, but also for our peers to understand what information is trying to be conveyed. When you do not see any community for what you need, then please use the reserved IXP free ranges for speedy deployment, but it would also be wise to start discussing your new community in the EURO-IX mailing list, or at the EURO-IX forums so that we can assign more permanent number for all to use.  
 
 Currently the community ranges are divided into 2 distinct ranges:
-* 0-999: Action Communities
-* 1000-1999: Informational Communities
+* `0-999` Action Communities
+* `1000-1999` Informational Communities
 
 Alternative implementations could use boundaries defined by multiples of binary prefixes.
 
@@ -49,22 +49,22 @@ Range of communities which can be set by the Route Server to give additional inf
 ## `RS:1000-1099:`
 | Range |   Description   |    Notes    |  Strip on import  |
 |:-----:|:---------------:|:-----------:|:-----------------:|
-|RS:1000:1|RPKI VALID|Prefix is RPKI VALID|strip yes|
-|RS:1000:2|RPKI UNKNOWN|Prefix is RPKI UNKNOWN|strip yes|
+|RS:1000:1|RPKI VALID|Prefix is RPKI VALID|yes|
+|RS:1000:2|RPKI UNKNOWN|Prefix is RPKI UNKNOWN|yes|
 |RS:1000:3|RPKI NOT CHECKED||strip yes|
-|RS:1000:4-*|Prefix is RPKI INVALID because of $REASON||strip yes|
-|RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|strip yes|
-|RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|strip yes|
-|RS:1001:3|MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|strip yes|
-|RS:1001:4|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|strip yes|
-|RS:1001:5|IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET *|strip yes|
-|RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS *|strip yes|
-|RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|strip no|
-|RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|strip yes|
-|RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |strip yes|
-|RS:1005:1| AS Object, Route Object and Organization *NOT* from the same region.| meant as a transitioning mechanism until full RPKI deployment |strip yes|
-|RS:1005:2| AS Object, Route Object and Organization from within the same region.| meant as a transitioning mechanism until full RPKI deployment (match)|strip yes|
-|RS:1005:3| AS Object, Route Object and Organization from within the same region *Not checked*| meant as a transitioning mechanism until full RPKI deployment (match)|strip yes|
+|RS:1000:4-*|Prefix is RPKI INVALID because of $REASON||yes|
+|RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|yes|
+|RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|yes|
+|RS:1001:3|MORE SPECIFIC THAN IRRDB|Prefix does not exist in IRRDB, but a less specific valid entry exists|yes|
+|RS:1001:4|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set|yes|
+|RS:1001:5|IRRDB INVALID ORIGIN AS|Origin AS not in peer AS-SET|yes|
+|RS:1001:6|IRRDB INVALID PREFIX FOR ORIGIN AS|Prefix not found in origin AS|yes|
+|RS:1002:1-*|TRACER (RS #)|IXP assigned ID for route server instance|no|
+|RS:1003:ms|measured RTT for advertising peer|IXP measured round trip time for peer in ms|yes|
+|RS:1004:$peerAS| Incoming Peer AS | Use Autonomous System Number of the incoming member for that route |yes|
+|RS:1005:1| AS Object, Route Object and Organization *NOT* from the same region.| meant as a transitioning mechanism until full RPKI deployment |yes|
+|RS:1005:2| AS Object, Route Object and Organization from within the same region.| meant as a transitioning mechanism until full RPKI deployment (match)|yes|
+|RS:1005:3| AS Object, Route Object and Organization from within the same region *Not checked*| meant as a transitioning mechanism until full RPKI deployment (match)|yes|
 
 
 ## `RS:1100-1199:` Filtered reasons
@@ -82,8 +82,8 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1101:7|as-path.first != peeras||
 |RS:1101:8|next hop IP != peer IP||
 |RS:1001:9|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set||
-|RS:1001:10|Origin AS not in peer AS-SET *||
-|RS:1001:11|Prefix not found in origin AS *||
+|RS:1001:10|Origin AS not in peer AS-SET||
+|RS:1001:11|Prefix not found in origin AS||
 |RS:1101:12|Prefix is RPKI UNKNOWN||
 |RS:1000:13|Prefix is RPKI INVALID||
 |RS:1101:14|transit-free ASN in AS-Path||
