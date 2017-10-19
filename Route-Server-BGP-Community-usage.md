@@ -51,7 +51,7 @@ Range of communities which can be set by the Route Server to give additional inf
 |:-----:|:---------------:|:-----------:|:-----------------:|
 |RS:1000:1|RPKI VALID|Prefix is RPKI VALID|yes|
 |RS:1000:2|RPKI UNKNOWN|Prefix is RPKI UNKNOWN|yes|
-|RS:1000:3|RPKI NOT CHECKED||strip yes|
+|RS:1000:3|RPKI NOT CHECKED||yes|
 |RS:1000:4-*|Prefix is RPKI INVALID because of $REASON||yes|
 |RS:1001:1|IRRDB VALID|Prefix exists in IRRDB|yes|
 |RS:1001:2|IRRDB NOT CHECKED|Prefix was not checked in IRRDB|yes|
@@ -81,11 +81,11 @@ Prefixes which have these communities are not expected to be advertised to anyon
 |RS:1101:6|AS path too short||
 |RS:1101:7|as-path.first != peeras||
 |RS:1101:8|next hop IP != peer IP||
-|RS:1001:9|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set||
-|RS:1001:10|Origin AS not in peer AS-SET||
-|RS:1001:11|Prefix not found in origin AS||
+|RS:1101:9|IRRDB Prefix not found in AS-SET or aut-num|Prefix was not found in the peer's as-set||
+|RS:1101:10|Origin AS not in peer AS-SET||
+|RS:1101:11|Prefix not found in origin AS||
 |RS:1101:12|Prefix is RPKI UNKNOWN||
-|RS:1000:13|Prefix is RPKI INVALID||
+|RS:1101:13|Prefix is RPKI INVALID||
 |RS:1101:14|transit-free ASN in AS-Path||
 |RS:1101:15|Too many BGP communities set on prefix||
 
