@@ -34,12 +34,12 @@ Range of communities to advertise to route server to take some kind of action wi
 ## `RS:100-199:*` AS Path prepending
 | Range |   Description   |    Notes    |  Strip on export  |   Priority   |
 |:-----:|:---------------:|:-----------:|:-----------------:|:------------:|
-|RS:101:PEERAS|Prepend to PEERAS once|yes|2|
-|RS:102:PEERAS|Prepend to PEERAS twice|yes|2|
-|RS:103:PEERAS|Prepend to PEERAS three times|yes|2|
-|RS:111:ms|Prepend once to peers higher than ms|yes|2|
-|RS:112:ms|Prepend twice to peers higher than ms|yes|2|
-|RS:113:ms|Prepend three times to peers higher than ms|yes|2|
+|RS:101:PEERAS|Prepend to PEERAS once||yes|2
+|RS:102:PEERAS|Prepend to PEERAS twice||yes|2
+|RS:103:PEERAS|Prepend to PEERAS three times||yes|2
+|RS:111:ms|Prepend once to peers higher than ms||yes|2
+|RS:112:ms|Prepend twice to peers higher than ms||yes|2
+|RS:113:ms|Prepend three times to peers higher than ms||yes|2
 
 ## `RS:200-899:*` Unassigned
 
