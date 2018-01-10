@@ -53,7 +53,7 @@ Again this is something you should decide for yourself.
 
 # Automated tools
 ## IXP manager
-## arouteserver
+## ARouteServer
 
 [ARouteServer](https://github.com/pierky/arouteserver) is a Python tool that automatically builds feature-rich configurations for BIRD and OpenBGPD route servers. Among the other [features](https://github.com/pierky/arouteserver#features) it offers options to enable prefixes and origin ASNs validation based on  an extended data-set made up by IRR records, RPKI ROAs and [Origin AS from ARIN Whois](https://mailman.nanog.org/pipermail/nanog/2017-December/093525.html), integration with [PeeringDB](https://www.peeringdb.com) to fetch networks' info (AS-SETs, max-prefix limits) and a rich set of control and informational BGP communities.
 
