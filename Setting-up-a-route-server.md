@@ -54,6 +54,31 @@ Again this is something you should decide for yourself.
 # Automated tools
 ## IXP manager
 ## arouteserver
+
+[ARouteServer](https://github.com/pierky/arouteserver) is a Python tool that automatically builds feature-rich configurations for BIRD and OpenBGPD route servers. Among the other [features](https://github.com/pierky/arouteserver#features) it offers options to enable prefixes and origin ASNs validation based on  an extended data-set made up by IRR records, RPKI ROAs and [Origin AS from ARIN Whois](https://mailman.nanog.org/pipermail/nanog/2017-December/093525.html), integration with [PeeringDB](https://www.peeringdb.com) to fetch networks' info (AS-SETs, max-prefix limits) and a rich set of control and informational BGP communities.
+
+ATOW, BIRD (1.6.3) and OpenBGPD (OpenBSD 6.0, 6.1 and 6.2) are supported, with almost feature parity between them; this can help to run a pair of route server which are based on different BGP daemons with no additional management overhead.
+
+A comprehensive list of features and options can be found within the docs website: https://arouteserver.readthedocs.io/
+
+### Installation and setup
+
+The installation process is quite straightforward and documented at https://arouteserver.readthedocs.io/en/latest/INSTALLATION.html
+
+Once installed, the `arouteserver configure` [command](https://github.com/pierky/arouteserver/tree/master/examples/auto-config) can be used to quickly initialize a working policy definition file (the `general.yml` file - [see it on GitHub](https://github.com/pierky/arouteserver/blob/master/config.d/general.yml)) based on best practices and suggestions.
+
+The list of clients, which contains ASNs, IP addresses, AS-SETs and all the client-specific options, can be manually configured by editing the `clients.yml` file or [automatically fetched](https://arouteserver.readthedocs.io/en/latest/USAGE.html#create-clients-yml-file-from-euro-ix-member-list-json-file) from [Euro-IX member list JSON file](https://github.com/euro-ix/json-schemas), like those exported by IXP-Manager; indeed, when this tool is also used, ARouteServer can be [easily configured](https://arouteserver.readthedocs.io/en/latest/USAGE.html#integration-with-ixp-manager) to fetch the list of clients and all the other options from it.
+
+### Usage
+
+Once the policy definition file has been configured and the list of clients filled out, the tool can be executed to build BIRD/OpenBGPD configuration files:
+
+```
+arouteserver bird --ip-ver 4 -o /etc/bird/bird4.conf
+```
+
+Some examples of configuration files built using ARouteServer can be found [on GitHub](https://github.com/pierky/arouteserver/tree/master/examples).
+
 ## DIY
 Python templating
 
