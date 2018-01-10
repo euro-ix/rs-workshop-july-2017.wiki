@@ -23,3 +23,6 @@ Python templating
 # Looking glass
 ## Alice-LG
 ## Others?
+
+# Thanks
+Special thanks to the following people for their help in writing/reviewing this document: 
