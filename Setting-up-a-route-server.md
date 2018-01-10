@@ -28,6 +28,8 @@ Of course this is just a basic description of what a route server is, if you wan
 ## Physical or VM?
 
 # BGP Filtering
+## naughty routes
+## peer policies
 
 
 # Automated tools
