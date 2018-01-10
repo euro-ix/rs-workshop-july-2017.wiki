@@ -30,12 +30,12 @@ Of course this is just a basic description of what a route server is, if you wan
 * [RFC7948](https://tools.ietf.org/html/rfc7948) Internet Exchange BGP Route Server Operations
 
 ## Why 2 route servers?
-As also said in[RFC7948 section 4.4](https://tools.ietf.org/html/rfc7948#section-4.4) a routeserver setup should never be only 1 server. This simply means that you will need to set up 2 route servers in your peering LAN. 
+As also said in [RFC7948 section 4.4](https://tools.ietf.org/html/rfc7948#section-4.4) a route server setup should never consist out of only 1 route server. This simply means that you will need to set up at least a second route servers in your peering LAN. 
+
 These two route servers should ideally interact exactly the same to the other peers (except for using a different IP address). They should peer with the same peers and thus should be sending out the same routes.
 It is therefore important to ask your peers to please peer with BOTH of your route servers (or none if they don't want to) but never with only 1 route server.
 
-Al tough the route servers should be almost the same in their peer interactions, it is definitely a valid idea to run different BGP daemons on the route servers, for example running BIRD on RS1 and GoBGP on RS2. This might be a good idea to prevent being dependent on 1 specific daemon, but if that is worth the extra management overhead is entirely up to you.
-
+Although the route servers should be almost the same in their peer interactions, it is definitely a valid idea to run different BGP daemons on the route servers, for example running BIRD on RS1 and GoBGP on RS2. This might be a good idea to prevent being dependent on 1 specific daemon, but if that is worth the extra management overhead is entirely up to you.
 
 ## Physical or VM?
 
