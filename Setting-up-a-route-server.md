@@ -87,7 +87,7 @@ Python templating
 ### Hardware
 
 ## GoBGP (someone else)
-## BGPd (someone else)
+## OpenBGPD (someone else)
 ## Cisco (someone else)
 
 # Looking glass
