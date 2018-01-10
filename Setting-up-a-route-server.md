@@ -40,6 +40,11 @@ It is therefore important to ask your peers to please peer with BOTH of your rou
 Although the route servers should be almost the same in their peer interactions, it is definitely a valid idea to run different BGP daemons on the route servers, for example running BIRD on RS1 and GoBGP on RS2. This might be a good idea to prevent being dependent on 1 specific daemon, but if that is worth the extra management overhead is entirely up to you.
 
 ## Physical or VM?
+> TL;DR - Should not matter to much
+
+Traditionally a Route Server was a physical device in the peering network, but there is no reason why you cannot make this a Virtual Machine. As long as its in the Peering LAN it should be fine.
+
+Again this is something you should decide for yourself.
 
 # BGP Filtering
 ## naughty routes
