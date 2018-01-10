@@ -3,10 +3,14 @@
 ## Why 2 route servers?
 ## Physical or VM?
 
+# BGP Filtering
+
+
 # Automated tools
 ## IXP manager
 ## arouteserver
 ## DIY
+Python templating
 
 # BGP Daemons
 ## BIRD
