@@ -6,7 +6,13 @@ A route server's primary goal is to make peering for your peers easier.
 
 As you probably well know a BGP peering, unlike with other routing protocols, needs to be set up explicitly on both sides. In an IXP environment where new peers join the peering LAN frequently it can become a lot of work for a peer to add new peers one by one.
 
-A route server helps the peers by offering to peer with everyone, collect everyone's routes, and advertise everyone's routes to everyone **while keeping the NEXT_HOP attribute unaltered**. It is important to understand that the route server will never be in the actual path of the end-to-end traffic flowing over your IXP. this is because the route server does NOT update the NEXT_HOP attribute.
+A route server helps the peers by offering to:
+* peer with everyone
+* collect everyone's routes
+* keep the advertised NEXT_HOP attributes unaltered
+* advertise everyone's routes to everyone (depending on policies which might have been set by the peers)
+
+It is important to understand that the route server will NEVER be in the actual path of the end-to-end traffic flowing over your IXP. This is because the route server does NOT update the NEXT_HOP attribute to its own IP address in the routes it receives.
 
 **(picture of how the peering relation is and how the traffic flows)**
 
