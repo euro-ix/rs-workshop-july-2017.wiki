@@ -1,20 +1,22 @@
 # Basic Theory
 ## What is a route server again?
 > TL;DR - An eBGP route reflector
-> [https://tools.ietf.org/html/rfc7947](RFC7947) Internet Exchange BGP Route Server
-> [https://tools.ietf.org/html/rfc7948](RFC7948) Internet Exchange BGP Route Server Operations
 
 A route server's primary goal is to make peering for your peers easier.
 
 As you probably well know a BGP peering, unlike with other routing protocols, needs to be set up explicitly on both sides. In an IXP environment where new peers join the peering LAN frequently it can become a lot of work for a peer to add new peers one by one.
 
-A route server helps the peers by offering to peer with everyone, collect everyone's routes, and advertise everyone's routes **while keeping the NEXT_HOP attribute unaltered**. 
+A route server helps the peers by offering to peer with everyone, collect everyone's routes, and advertise everyone's routes to everyone **while keeping the NEXT_HOP attribute unaltered**. It is important to understand that the route server will never be in the actual path of the end-to-end traffic flowing over your IXP. this is because the route server does NOT update the NEXT_HOP attribute.
 
+**(picture of how the peering relation is and how the traffic flows)**
 
+By having a central route server which collects all routes the peers no longer need to update their peerings each time a new peer enters the peering LAN. They simply peer with the route server once and wait until the other peers also peer with the route server.
+ 
+Usually a route server is offered by the IXP operator as a service, meaning that peers are not required to peer with the route server and that private peerings between individual peers is still allowed and encouraged.
 
-
-Sources:
-
+Of course this is just a basic description of what a route server is, if you want to read more we recommend the following 2 RFCs:
+* [RFC7947](https://tools.ietf.org/html/rfc7947) Internet Exchange BGP Route Server
+* [RFC7948](https://tools.ietf.org/html/rfc7948) Internet Exchange BGP Route Server Operations
 
 ## Why 2 route servers?
 ## Physical or VM?
