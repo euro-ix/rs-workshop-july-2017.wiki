@@ -31,6 +31,7 @@ Of course this is just a basic description of what a route server is, if you wan
 
 ## Why 2 route servers?
 > TL;DR - Hot backup
+
 As also said in [RFC7948 section 4.4](https://tools.ietf.org/html/rfc7948#section-4.4) a route server setup should never consist out of only 1 route server. This simply means that you will need to set up at least a second route servers in your peering LAN. 
 
 These two route servers should ideally interact exactly the same to the other peers (except for using a different IP address). They should peer with the same peers and thus should be sending out the same routes.
