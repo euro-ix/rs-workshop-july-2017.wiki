@@ -1,6 +1,6 @@
 # Basic Theory
 ## What is a route server again?
-> TL;DR - An eBGP Route reflector> 
+> TL;DR - An eBGP Route reflector
 
 A route server's primary goal is to make peering for your peers easier.
 
