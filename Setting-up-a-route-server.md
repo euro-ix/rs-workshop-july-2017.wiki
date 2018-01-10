@@ -1,4 +1,8 @@
 # Basic Theory
+(UNDER CONSTRUCTION)
+This document is meant to give IXPs information in how to set up their own route server in their peering LAN.
+We do not claim to be the ultimate source of knowledge on route servers or anything else for that matter, if there is anything in here which you do not agree with then do not hesitate to start a discussion!
+
 ## What is a route server again?
 > TL;DR - An eBGP route reflector
 
