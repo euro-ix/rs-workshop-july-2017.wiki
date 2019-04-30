@@ -3,8 +3,8 @@
 The workshop will be a 2 day event, starting day 1 at 11am and day 2 from 9am to 5pm.
 
 ## Where and when
-AMS-IX
-Frederiksplein 42
+AMS-IX  
+Frederiksplein 42  
 1017 XN Amsterdam
 
 When: To be decided. Please participate here: https://doodle.com/poll/encrdwwtqc4z8dyt
