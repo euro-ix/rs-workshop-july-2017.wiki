@@ -7,7 +7,7 @@ AMS-IX
 Frederiksplein 42  
 1017 XN Amsterdam
 
-When: To be decided. Please participate here: https://doodle.com/poll/encrdwwtqc4z8dyt
+When: July 17th + 18th, Doodle: https://doodle.com/poll/encrdwwtqc4z8dyt
 
 ## Possible Topics
 Here are some ideas that came up so far. Feel free to add your own topic to the list:
@@ -18,5 +18,9 @@ Here are some ideas that came up so far. Feel free to add your own topic to the 
 - RPKI AS-SETs (AS-Cones)
 - Routinator as a validator or something more?
 - MANRS validation tool?
+
+### "Leftovers" from last workshop
+- RS API/birdwatcher API/Alice LG
+- Best practices
+- Alternative BGPd implementations (GoBGP, FRR, OpenBGPd, ?)
 - Route Server Monitoring
-- birdwatcher API / Alice LG
